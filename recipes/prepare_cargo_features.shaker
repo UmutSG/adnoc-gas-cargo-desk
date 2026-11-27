@@ -47,6 +47,14 @@
         "expression": "if(berth_status \u003d\u003d \"Open\", 1, 0)",
         "column": "berth_open"
       }
+    },
+    {
+      "metaType": "PROCESSOR",
+      "type": "CreateColumnWithGREL",
+      "params": {
+        "expression": "datePart(laycan_start, \"months\")",
+        "column": "laycan_month"
+      }
     }
   ],
   "maxProcessedMemTableBytes": -1,
