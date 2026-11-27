@@ -30,6 +30,7 @@
   "computedColumns": [],
   "writeComputedColumnsInOutput": false,
   "centileTDigest": false,
+  "mode": "FILTERS",
   "valueSplits": [
     {
       "outputIndex": 0,
@@ -94,9 +95,12 @@
     {
       "filter": {
         "uiData": {
-          "mode": "\u0026\u0026",
+          "mode": "CUSTOM",
+          "$latestOperator": "\u0026\u0026",
+          "$filterOptions": "CUSTOM",
           "conditions": []
         },
+        "expression": "laycan_start \u003c toDate(\"2026-09-01\", \"yyyy-MM-dd\")",
         "distinct": false,
         "enabled": true
       },
