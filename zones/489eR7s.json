@@ -1,7 +1,40 @@
 {
   "name": "01 · Cargo Data Inputs",
   "color": "#2ab1ac",
-  "items": [],
+  "items": [
+    {
+      "objectId": "lifting_programme",
+      "objectType": "DATASET"
+    },
+    {
+      "objectId": "historical_liftings",
+      "objectType": "DATASET"
+    },
+    {
+      "objectId": "vessels",
+      "objectType": "DATASET"
+    },
+    {
+      "objectId": "vessel_eta_reports",
+      "objectType": "DATASET"
+    },
+    {
+      "objectId": "berths",
+      "objectType": "DATASET"
+    },
+    {
+      "objectId": "berth_calendar",
+      "objectType": "DATASET"
+    },
+    {
+      "objectId": "tanks",
+      "objectType": "DATASET"
+    },
+    {
+      "objectId": "buyer_contracts",
+      "objectType": "DATASET"
+    }
+  ],
   "shared": [],
   "position": {},
   "shortDesc": "Inputs: lifting programme, history, vessels, ETAs, berths, berth calendar, tanks, buyer contracts (flat files). Purpose: the scheduling desk\u0027s source data.",
