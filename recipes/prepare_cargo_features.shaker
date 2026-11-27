@@ -55,6 +55,17 @@
         "expression": "datePart(laycan_start, \"months\")",
         "column": "laycan_month"
       }
+    },
+    {
+      "metaType": "PROCESSOR",
+      "type": "DateFormatter",
+      "params": {
+        "inCol": "reported_eta",
+        "outCol": "eta_date",
+        "format": "yyyy-MM-dd",
+        "timezone_id": "UTC",
+        "lang": "en_US"
+      }
     }
   ],
   "maxProcessedMemTableBytes": -1,
