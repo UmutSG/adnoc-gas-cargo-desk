@@ -4,6 +4,7 @@
   "items": [],
   "shared": [],
   "position": {},
+  "shortDesc": "Evaluates the delay model on a new month of liftings; the evaluation store shows performance and drift; retrain scenario.",
   "tags": [],
   "customFields": {},
   "checklists": {
