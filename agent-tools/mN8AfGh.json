@@ -12,6 +12,9 @@
   "singleInstance": false,
   "requireHumanApproval": false,
   "allowEditingInputs": false,
+  "additionalDescriptionForLLM": "Delay-model inputs and explanations per cargo (dataset cargo_risk). Filter cargo_id EQUALS \u0027C-116\u0027 (returns \u0027before\u0027 and \u0027after\u0027 rows; use \u0027after\u0027 unless asked). Columns: eta_vs_laycan_hours, wind_forecast_kn, berth_open (1/0), berth_status, reason (berth closure reason), product_berths_open, vessel_age_years, laycan_month, proba_1 (delay risk), explanations (JSON of feature contributions, larger \u003d pushes risk up).",
+  "description": "Delay-model inputs and explanations per cargo (dataset cargo_risk). Filter cargo_id EQUALS \u0027C-116\u0027 (returns \u0027before\u0027 and \u0027after\u0027 rows; use \u0027after\u0027 unless asked). Columns: eta_vs_laycan_hours, wind_forecast_kn, berth_open (1/0), berth_status, reason (berth closure reason), product_berths_open, vessel_age_years, laycan_month, proba_1 (delay risk), explanations (JSON of feature contributions, larger \u003d pushes risk up).",
+  "shortDesc": "Delay-model features, berth status and risk explanations per cargo (cargo_risk).",
   "creationTag": {
     "versionNumber": 0,
     "lastModifiedBy": {
