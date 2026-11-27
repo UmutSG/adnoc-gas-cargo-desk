@@ -1,7 +1,20 @@
 {
   "name": "06 · MLOps",
   "color": "#2ab1ac",
-  "items": [],
+  "items": [
+    {
+      "objectId": "liftings_recent",
+      "objectType": "DATASET"
+    },
+    {
+      "objectId": "split_by_period",
+      "objectType": "RECIPE"
+    },
+    {
+      "objectId": "liftings_train",
+      "objectType": "DATASET"
+    }
+  ],
   "shared": [],
   "position": {},
   "shortDesc": "Evaluates the delay model on a new month of liftings; the evaluation store shows performance and drift; retrain scenario.",
