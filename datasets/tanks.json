@@ -2,6 +2,7 @@
   "type": "UploadedFiles",
   "managed": false,
   "featureGroup": false,
+  "shortDesc": "Storage per product: capacity, opening stock, daily production (Das Island LNG, Ruwais LPG tanks, Ruwais sulphur stockpile).",
   "formatType": "csv",
   "checklists": {
     "checklists": []
