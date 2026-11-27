@@ -6,6 +6,9 @@
     "LLM": [
       "RECIPE:draft_buyer_notices",
       "RECIPE:embed_gtc_documents"
+    ],
+    "AGENT": [
+      "SAVED_MODEL:TEHNTjlH"
     ]
   }
 }
