@@ -7,6 +7,16 @@
   "embeddingLLMId": "openai:openai-md:text-embedding-3-small",
   "distanceMetric": "DEFAULT",
   "vectorIndexType": "DEFAULT",
+  "metadataColumnsSchema": [
+    {
+      "filterable": true,
+      "name": "dku_file_path",
+      "type": "string",
+      "isColumnEdited": false,
+      "timestampNoTzAsDate": false,
+      "maxLength": -1
+    }
+  ],
   "envSelection": {
     "envMode": "EXPLICIT_ENV",
     "envName": "INTERNAL_retrieval_augmented_generation_v1"
