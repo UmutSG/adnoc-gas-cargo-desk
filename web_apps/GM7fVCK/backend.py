@@ -183,7 +183,7 @@ def _score_api(feats):
             import logging
             logging.warning("Calling %s (API key found: %s, length %s)", base.split("/public")[0], bool(key), len(key) if key else 0)
             r = requests.post(base + "/" + API_ENDPOINT + "/predict", json={"features": feats},
-                              auth=(key, "") if key else None, timeout=4, verify=False)
+                              headers={"Authorization": "Bearer " + key} if key else {}, timeout=4, verify=False)
             if r.status_code == 200:
                 res = r.json().get("result", {})
                 probas = res.get("probas", {})
