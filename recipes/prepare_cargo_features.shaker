@@ -31,7 +31,16 @@
   "columnOrder": [],
   "columnUseScientificNotationByName": {},
   "exploreUIParams": {},
-  "steps": [],
+  "steps": [
+    {
+      "metaType": "PROCESSOR",
+      "type": "CreateColumnWithGREL",
+      "params": {
+        "expression": "datePart(planned_date, \"years\") - build_year",
+        "column": "vessel_age_years"
+      }
+    }
+  ],
   "maxProcessedMemTableBytes": -1,
   "previewMode": "ALL_ROWS",
   "vizSampling": {
