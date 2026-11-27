@@ -8,6 +8,9 @@
   "singleInstance": false,
   "requireHumanApproval": false,
   "allowEditingInputs": false,
+  "additionalDescriptionForLLM": "Scores a what-if record with the delay-risk model (saved model delay_risk_model). Input record fields: eta_vs_laycan_hours (int, ETA minus laycan start in hours), wind_forecast_kn (int), berth_open (1/0), product_berths_open (int), vessel_age_years (int), product (\u0027LPG\u0027,\u0027LNG\u0027,\u0027Sulphur\u0027), laycan_month (int). Returns probas[\u00271\u0027] \u003d probability of missing the laycan. Use for what-if questions; for the current score of a cargo use cargo_risk_lookup.",
+  "description": "Scores a what-if record with the delay-risk model (saved model delay_risk_model). Input record fields: eta_vs_laycan_hours (int, ETA minus laycan start in hours), wind_forecast_kn (int), berth_open (1/0), product_berths_open (int), vessel_age_years (int), product (\u0027LPG\u0027,\u0027LNG\u0027,\u0027Sulphur\u0027), laycan_month (int). Returns probas[\u00271\u0027] \u003d probability of missing the laycan. Use for what-if questions; for the current score of a cargo use cargo_risk_lookup.",
+  "shortDesc": "What-if delay-risk scoring with the deployed delay model.",
   "creationTag": {
     "versionNumber": 0,
     "lastModifiedBy": {
