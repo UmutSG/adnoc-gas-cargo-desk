@@ -54,6 +54,6 @@
   "outputModelMetadata": false,
   "refitModel": false,
   "batchSize": 100,
-  "outputExplanations": false,
+  "outputExplanations": true,
   "overrideModelSpecifiedThreshold": false
 }
