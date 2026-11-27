@@ -55,6 +55,8 @@
     }
   },
   "labels": [],
+  "description": "Agent evaluation recipe (prompt-recipe input): answer relevancy plus LLM-judge traits Grounded and cited, Boundaries and Conciseness; results in cargo_desk_answers_scored, cargo_desk_eval_metrics and the agent evaluation store agent_eval_store. Judge: gpt-6-luna.",
+  "shortDesc": "Scores the Cargo Desk answers into agent_eval_store.",
   "creationTag": {
     "versionNumber": 0,
     "lastModifiedBy": {
