@@ -1,0 +1,229 @@
+{
+  "joins": [
+    {
+      "table2": 1,
+      "table1": 0,
+      "conditionsMode": "AND",
+      "type": "LEFT",
+      "outerJoinOnTheLeft": true,
+      "on": []
+    }
+  ],
+  "selectedColumns": [
+    {
+      "name": "cargo_id",
+      "table": 0
+    },
+    {
+      "name": "product",
+      "table": 0
+    },
+    {
+      "name": "site",
+      "table": 0
+    },
+    {
+      "name": "buyer_id",
+      "table": 0
+    },
+    {
+      "name": "vessel_id",
+      "table": 0
+    },
+    {
+      "name": "quantity_t",
+      "table": 0
+    },
+    {
+      "name": "laycan_start",
+      "table": 0
+    },
+    {
+      "name": "laycan_end",
+      "table": 0
+    },
+    {
+      "name": "planned_berth",
+      "table": 0
+    },
+    {
+      "name": "planned_date",
+      "table": 0
+    },
+    {
+      "name": "incoterm",
+      "table": 0
+    },
+    {
+      "name": "cargo_status",
+      "table": 0
+    },
+    {
+      "name": "scenario",
+      "table": 0
+    },
+    {
+      "name": "report_time",
+      "table": 0
+    },
+    {
+      "name": "reported_eta",
+      "table": 0
+    },
+    {
+      "name": "eta_vs_laycan_hours",
+      "table": 0
+    },
+    {
+      "name": "wind_forecast_kn",
+      "table": 0
+    },
+    {
+      "name": "vessel_name",
+      "table": 0
+    },
+    {
+      "name": "vessel_type",
+      "table": 0
+    },
+    {
+      "name": "cargo_capacity_t",
+      "table": 0
+    },
+    {
+      "name": "build_year",
+      "table": 0
+    },
+    {
+      "name": "operator",
+      "table": 0
+    },
+    {
+      "name": "buyer_name",
+      "table": 0
+    },
+    {
+      "name": "country",
+      "table": 0
+    },
+    {
+      "name": "contract_type",
+      "table": 0
+    },
+    {
+      "name": "laycan_flex_days",
+      "table": 0
+    },
+    {
+      "name": "notice_hours",
+      "table": 0
+    },
+    {
+      "name": "demurrage_usd_per_day",
+      "table": 0
+    },
+    {
+      "name": "berth_id",
+      "table": 0
+    },
+    {
+      "name": "max_vessel_t",
+      "table": 0
+    },
+    {
+      "name": "loading_hours",
+      "table": 0
+    },
+    {
+      "name": "date",
+      "table": 1
+    },
+    {
+      "name": "berth_status",
+      "table": 1
+    },
+    {
+      "name": "reason",
+      "table": 1
+    },
+    {
+      "name": "product_berths_open",
+      "table": 2
+    }
+  ],
+  "resolvedSelectedColumns": [],
+  "engineParams": {
+    "hive": {
+      "skipPrerunValidate": false,
+      "hiveconf": [],
+      "inheritConf": "default",
+      "addDkuUdf": false,
+      "executionEngine": "HIVESERVER2"
+    },
+    "sqlPipelineParams": {
+      "pipelineAllowMerge": true,
+      "pipelineAllowStart": true
+    },
+    "cdePipelineParams": {
+      "pipelineAllowMerge": true,
+      "pipelineAllowStart": true
+    },
+    "impala": {
+      "forceStreamMode": true
+    },
+    "containerSelection": {
+      "containerMode": "INHERIT"
+    },
+    "lowerCaseSchemaIfEngineRequiresIt": true,
+    "sparkSQL": {
+      "skipPrerunValidate": false,
+      "pipelineAllowMerge": true,
+      "useGlobalMetastore": false,
+      "pipelineAllowStart": true,
+      "readParams": {
+        "mode": "AUTO",
+        "autoModeRepartitionInto": 10,
+        "map": {}
+      },
+      "overwriteOutputSchema": false,
+      "executionEngine": "SPARK_SUBMIT",
+      "sparkConfig": {
+        "inheritConf": "spark-XS-2-workers-of-1-CPU-3Gb-Ram",
+        "conf": []
+      }
+    }
+  },
+  "virtualInputs": [
+    {
+      "outputColumnsSelectionMode": "AUTO_NON_CONFLICTING",
+      "preFilter": {
+        "distinct": false,
+        "enabled": false
+      },
+      "originLabel": "cargo_details",
+      "index": 0,
+      "computedColumns": []
+    },
+    {
+      "outputColumnsSelectionMode": "AUTO_NON_CONFLICTING",
+      "preFilter": {
+        "distinct": false,
+        "enabled": false
+      },
+      "originLabel": "berth_calendar",
+      "index": 1,
+      "computedColumns": []
+    },
+    {
+      "outputColumnsSelectionMode": "AUTO_NON_CONFLICTING",
+      "preFilter": {
+        "distinct": false,
+        "enabled": false
+      },
+      "originLabel": "open_berths_by_day",
+      "index": 2,
+      "computedColumns": []
+    }
+  ],
+  "enableAutoCastInJoinConditions": false
+}
