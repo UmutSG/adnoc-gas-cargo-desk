@@ -1,0 +1,25 @@
+{
+  "name": "delay_drivers_lookup",
+  "type": "DatasetRowLookup",
+  "params": {
+    "retrievalMode": "SINGLE_RECORD",
+    "maxRecords": 5,
+    "datasetInteractionUserMode": "AS_TOOL_RUNNER"
+  },
+  "dkuProperties": [],
+  "singleInstance": false,
+  "requireHumanApproval": false,
+  "allowEditingInputs": false,
+  "creationTag": {
+    "versionNumber": 0,
+    "lastModifiedBy": {
+      "login": "umut.satir@dataiku.com"
+    },
+    "lastModifiedOn": 1795778117677
+  },
+  "tags": [],
+  "customFields": {},
+  "checklists": {
+    "checklists": []
+  }
+}
