@@ -11,6 +11,7 @@ from flask import jsonify, request
 PROJECT_NOTE = "ADNOCGAS_CARGODESK"
 MODEL_ID = "u6C5ATKj"
 API_URLS = [
+    "https://api-0695c1a1-a3e468a0-int2.gis-dataiker-2.getitstarted.dataiku.com/public/api/v1/cargo_delay_risk",
     "https://api-node-0695c1a1-0.api-h-node-0695c1a1.space-a3e468a0-int2.svc.cluster.local:12000/public/api/v1/cargo_delay_risk",
     "https://api-node-0695c1a1-1.api-h-node-0695c1a1.space-a3e468a0-int2.svc.cluster.local:12000/public/api/v1/cargo_delay_risk",
 ]
@@ -179,6 +180,8 @@ def _score_api(feats):
     for base in API_URLS:
         try:
             key = _api_key()
+            import logging
+            logging.info("Calling %s (API key found: %s)", base.split("/public")[0], bool(key))
             r = requests.post(base + "/" + API_ENDPOINT + "/predict", json={"features": feats},
                               auth=(key, "") if key else None, timeout=4, verify=False)
             if r.status_code == 200:
@@ -189,7 +192,7 @@ def _score_api(feats):
                     p1 = res["proba_1"]
                 if p1 is not None:
                     return float(p1)
-            last = "HTTP %s" % r.status_code
+            last = "HTTP %s %s" % (r.status_code, r.text[:120])
         except Exception as exc:
             last = str(exc)[:120]
     raise RuntimeError("API unreachable: %s" % last)
