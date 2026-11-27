@@ -2,6 +2,7 @@
   "type": "UploadedFiles",
   "managed": false,
   "featureGroup": false,
+  "formatType": "csv",
   "checklists": {
     "checklists": []
   },
@@ -23,6 +24,37 @@
       "enabled": false,
       "rules": []
     }
+  },
+  "formatParams": {
+    "style": "excel",
+    "charset": "utf-8",
+    "separator": ",",
+    "quoteChar": "\"",
+    "escapeChar": "\\",
+    "maxRowChars": 100000000,
+    "dateSerializationFormat": "ISO",
+    "arrayMapFormat": "json",
+    "hiveSeparators": [
+      "\u0002",
+      "\u0003",
+      "\u0004",
+      "\u0005",
+      "\u0006",
+      "\u0007",
+      "\b"
+    ],
+    "skipRowsBeforeHeader": 0,
+    "parseHeaderRow": true,
+    "skipRowsAfterHeader": 0,
+    "probableNumberOfRecords": 14,
+    "normalizeBooleans": false,
+    "normalizeDoubles": true,
+    "readAdditionalColumnsBehavior": "INSERT_IN_DATA_WARNING",
+    "readMissingColumnsBehavior": "DISCARD_SILENT",
+    "readDataTypeMismatchBehavior": "DISCARD_WARNING",
+    "writeDataTypeMismatchBehavior": "DISCARD_WARNING",
+    "fileReadFailureBehavior": "FAIL",
+    "compress": ""
   },
   "partitioning": {
     "ignoreNonMatchingFile": false,
@@ -53,7 +85,22 @@
     }
   },
   "schema": {
-    "columns": [],
+    "columns": [
+      {"name":"lifting_id","type":"string"},
+      {"name":"product","type":"string"},
+      {"name":"berth_id","type":"string"},
+      {"name":"vessel_id","type":"string"},
+      {"name":"vessel_type","type":"string"},
+      {"name":"vessel_age_years","type":"string"},
+      {"name":"cargo_t","type":"string"},
+      {"name":"laycan_start","type":"string"},
+      {"name":"laycan_end","type":"string"},
+      {"name":"eta_vs_laycan_hours","type":"string"},
+      {"name":"wind_forecast_kn","type":"string"},
+      {"name":"berth_open","type":"string"},
+      {"name":"product_berths_open","type":"string"},
+      {"name":"actual_loading_complete","type":"string"}
+    ],
     "userModified": true
   },
   "typeSystemVersion": "V2",
