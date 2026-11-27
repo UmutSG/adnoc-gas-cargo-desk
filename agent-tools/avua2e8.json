@@ -1,0 +1,29 @@
+{
+  "name": "replan_berths",
+  "type": "InlinePython",
+  "params": {
+    "containerExecSelection": {
+      "containerMode": "INHERIT"
+    },
+    "codeEnvSelection": {
+      "envMode": "INHERIT"
+    },
+    "dependencies": []
+  },
+  "dkuProperties": [],
+  "singleInstance": false,
+  "requireHumanApproval": false,
+  "allowEditingInputs": false,
+  "creationTag": {
+    "versionNumber": 0,
+    "lastModifiedBy": {
+      "login": "umut.satir@dataiku.com"
+    },
+    "lastModifiedOn": 1795778072874
+  },
+  "tags": [],
+  "customFields": {},
+  "checklists": {
+    "checklists": []
+  }
+}
