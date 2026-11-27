@@ -2,6 +2,7 @@
   "type": "Filesystem",
   "managed": true,
   "featureGroup": false,
+  "shortDesc": "Past liftings with the label missed_laycan (finished loading after the laycan end) and hours late — delay model training set.",
   "formatType": "csv",
   "checklists": {
     "checklists": []
