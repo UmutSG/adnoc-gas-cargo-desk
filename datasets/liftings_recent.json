@@ -1,7 +1,8 @@
 {
-  "type": "PostgreSQL",
+  "type": "Filesystem",
   "managed": true,
   "featureGroup": false,
+  "formatType": "csv",
   "checklists": {
     "checklists": []
   },
@@ -24,6 +25,37 @@
       "rules": []
     }
   },
+  "formatParams": {
+    "style": "unix",
+    "charset": "utf8",
+    "separator": "\t",
+    "quoteChar": "\"",
+    "escapeChar": "\\",
+    "maxRowChars": 100000000,
+    "dateSerializationFormat": "ISO",
+    "arrayMapFormat": "json",
+    "hiveSeparators": [
+      "\u0002",
+      "\u0003",
+      "\u0004",
+      "\u0005",
+      "\u0006",
+      "\u0007",
+      "\b"
+    ],
+    "skipRowsBeforeHeader": 0,
+    "parseHeaderRow": false,
+    "skipRowsAfterHeader": 0,
+    "probableNumberOfRecords": 0,
+    "normalizeBooleans": false,
+    "normalizeDoubles": true,
+    "readAdditionalColumnsBehavior": "INSERT_IN_DATA_WARNING",
+    "readMissingColumnsBehavior": "DISCARD_SILENT",
+    "readDataTypeMismatchBehavior": "DISCARD_WARNING",
+    "writeDataTypeMismatchBehavior": "DISCARD_WARNING",
+    "fileReadFailureBehavior": "FAIL",
+    "compress": "gz"
+  },
   "partitioning": {
     "ignoreNonMatchingFile": false,
     "considerMissingRequestedPartitionsAsEmpty": false,
@@ -38,30 +70,20 @@
   },
   "tags": [],
   "params": {
-    "writeWithCopyBadDataBehavior": "NOVERIFY_ERROR",
-    "connection": "api-node-referenced-data",
+    "connection": "filesystem_managed",
+    "path": "${projectKey}/liftings_recent",
     "notReadyIfEmpty": false,
-    "mode": "table",
-    "partitioningType": "custom",
-    "normalizeDoubles": true,
-    "table": "${NODE}_liftings_recent_${projectKey}",
-    "tableCreationMode": "auto",
-    "writeInsertBatchSize": 10000,
-    "writeDescriptionsAsSQLComment": false,
-    "writeDatasetDescriptionAsSQLComment": "DISABLED",
-    "writeColumnDescriptionsAsSQLComment": "DISABLED",
-    "noDropOnSchemaMismatch": true,
-    "stringSizeChangeAsIncompatibility": true,
-    "writeJDBCBadDataBehavior": "DISCARD_ROW",
-    "datetimenotzReadMode": "AS_IS",
-    "dateonlyReadMode": "AS_IS",
+    "filesSelectionRules": {
+      "mode": "ALL",
+      "excludeRules": [],
+      "includeRules": [],
+      "explicitFiles": []
+    },
     "variablesExpansionLoopConfig": {
       "enabled": false,
       "mode": "CREATE_VARIABLE_FOR_EACH_COLUMN",
       "replacements": []
-    },
-    "sparkJdbcAccess": "NONE",
-    "numPartitions": -1
+    }
   },
   "schema": {
     "columns": [
