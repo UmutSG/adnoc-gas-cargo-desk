@@ -2,8 +2,8 @@
   "name": "cargo_risk_lookup",
   "type": "DatasetRowLookup",
   "params": {
-    "retrievalMode": "SINGLE_RECORD",
-    "maxRecords": 5,
+    "retrievalMode": "MULTIPLE_RECORDS",
+    "maxRecords": 40,
     "datasetInteractionUserMode": "AS_TOOL_RUNNER",
     "datasetSmartName": "optimised_plan",
     "datasetRef": "optimised_plan"
