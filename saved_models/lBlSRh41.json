@@ -6,7 +6,7 @@
   "rebuildBehavior": "EXPLICIT",
   "cleanTemporaryVersionsPostJob": false,
   "name": "Contract Advisor",
-  "activeVersion": "v2",
+  "activeVersion": "v3",
   "inlineVersions": [
     {
       "versionId": "v1",
