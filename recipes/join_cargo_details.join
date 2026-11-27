@@ -4,9 +4,81 @@
       "table2": 1,
       "table1": 0,
       "conditionsMode": "AND",
-      "type": "LEFT",
+      "type": "INNER",
       "outerJoinOnTheLeft": true,
-      "on": []
+      "on": [
+        {
+          "column1": {
+            "name": "cargo_id",
+            "table": 0
+          },
+          "column2": {
+            "name": "cargo_id",
+            "table": 1
+          },
+          "type": "EQ"
+        }
+      ]
+    },
+    {
+      "table2": 2,
+      "table1": 0,
+      "conditionsMode": "AND",
+      "type": "INNER",
+      "outerJoinOnTheLeft": true,
+      "on": [
+        {
+          "column1": {
+            "name": "vessel_id",
+            "table": 0
+          },
+          "column2": {
+            "name": "vessel_id",
+            "table": 2
+          },
+          "type": "EQ"
+        }
+      ]
+    },
+    {
+      "table2": 3,
+      "table1": 0,
+      "conditionsMode": "AND",
+      "type": "INNER",
+      "outerJoinOnTheLeft": true,
+      "on": [
+        {
+          "column1": {
+            "name": "buyer_id",
+            "table": 0
+          },
+          "column2": {
+            "name": "buyer_id",
+            "table": 3
+          },
+          "type": "EQ"
+        }
+      ]
+    },
+    {
+      "table2": 4,
+      "table1": 0,
+      "conditionsMode": "AND",
+      "type": "INNER",
+      "outerJoinOnTheLeft": true,
+      "on": [
+        {
+          "column1": {
+            "name": "planned_berth",
+            "table": 0
+          },
+          "column2": {
+            "name": "berth_id",
+            "table": 4
+          },
+          "type": "EQ"
+        }
+      ]
     }
   ],
   "selectedColumns": [
