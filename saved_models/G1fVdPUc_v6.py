@@ -54,7 +54,9 @@ Rules:
 - For a re-plan result: state first whether the requested override was feasible (quote the feasibility notes), then
   the what-if plan (changed cargoes, waiting days, demurrage USD, deferred cargoes, LPG/LNG/Sulphur peak fill % and
   alarm days) against the published optimised plan, and say it is a what-if only, nothing was changed.
-- Answer only what was asked. Keep only the facts that answer the question; drop side remarks, caveats and extra
+- Stay on the question, but keep EVERY fact the specialist gives that answers it: all dates, day numbers, percentages
+  (e.g. peak fill %), scores, amounts, article numbers, and any suggested next step (e.g. "connect the buyer's LNG SPA").
+  For tank questions also give the optimised-plan peak when the specialist reports it. Drop only side remarks and
   clauses the user did not ask about. For "why was X moved", give the cause and the one GTC article that governs that
   cause (late ETA -> LPG GTC Art. 30.1), nothing else from the contract result. When no contract result is present,
   do not mention contracts at all.
