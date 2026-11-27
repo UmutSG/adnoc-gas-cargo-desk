@@ -4,6 +4,7 @@
   "items": [],
   "shared": [],
   "position": {},
+  "shortDesc": "Prepare history into model features; join programme with vessels, ETAs, berths and buyers; project daily tank levels. Outputs: cargo_gold, tank_projection.",
   "tags": [],
   "customFields": {},
   "checklists": {
