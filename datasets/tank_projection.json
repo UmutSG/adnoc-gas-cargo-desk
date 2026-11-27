@@ -100,7 +100,7 @@
       {"name":"alarm_pct","type":"double"},
       {"name":"above_alarm","type":"boolean"}
     ],
-    "userModified": true
+    "userModified": false
   },
   "typeSystemVersion": "V2",
   "dkuProperties": [],
