@@ -4,7 +4,8 @@
       "SAVED_MODEL:u6C5ATKj"
     ],
     "LLM": [
-      "RECIPE:draft_buyer_notices"
+      "RECIPE:draft_buyer_notices",
+      "RECIPE:embed_gtc_documents"
     ]
   }
 }
