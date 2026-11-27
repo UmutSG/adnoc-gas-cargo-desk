@@ -2,6 +2,7 @@
   "type": "Filesystem",
   "managed": true,
   "featureGroup": false,
+  "shortDesc": "LLM drafts (JSON) of the schedule-change notice per changed cargo. Drafts only — never sent.",
   "formatType": "csv",
   "checklists": {
     "checklists": []
