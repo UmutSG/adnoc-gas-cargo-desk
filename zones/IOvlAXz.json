@@ -1,7 +1,60 @@
 {
   "name": "03 · Delay Prediction \u0026 Berth Optimisation",
   "color": "#2ab1ac",
-  "items": [],
+  "items": [
+    {
+      "objectId": "liftings_train",
+      "objectType": "DATASET"
+    },
+    {
+      "objectId": "split_by_period",
+      "objectType": "RECIPE"
+    },
+    {
+      "objectId": "liftings_recent",
+      "objectType": "DATASET"
+    },
+    {
+      "objectId": "cargo_risk",
+      "objectType": "DATASET"
+    },
+    {
+      "objectId": "score_delay_risk",
+      "objectType": "RECIPE"
+    },
+    {
+      "objectId": "tank_projection",
+      "objectType": "DATASET"
+    },
+    {
+      "objectId": "optimise_berth_plan",
+      "objectType": "RECIPE"
+    },
+    {
+      "objectId": "optimised_plan",
+      "objectType": "DATASET"
+    },
+    {
+      "objectId": "plan_changes",
+      "objectType": "DATASET"
+    },
+    {
+      "objectId": "buyer_notices",
+      "objectType": "DATASET"
+    },
+    {
+      "objectId": "draft_buyer_notices",
+      "objectType": "RECIPE"
+    },
+    {
+      "objectId": "notice_drafts",
+      "objectType": "DATASET"
+    },
+    {
+      "objectId": "parse_buyer_notices",
+      "objectType": "RECIPE"
+    }
+  ],
   "shared": [],
   "position": {},
   "shortDesc": "Delay model predicts which cargoes miss their loading window; an optimiser re-assigns berths and days; GenAI drafts buyer notices. Outputs: cargo_risk, optimised_plan, plan_changes, buyer_notices.",
