@@ -95,12 +95,15 @@
       {"name":"vessel_age_years","type":"bigint"},
       {"name":"cargo_t","type":"bigint"},
       {"name":"laycan_start","type":"dateonly"},
+      {"name":"laycan_month","type":"bigint"},
       {"name":"laycan_end","type":"dateonly"},
       {"name":"eta_vs_laycan_hours","type":"bigint"},
       {"name":"wind_forecast_kn","type":"bigint"},
       {"name":"berth_open","type":"bigint"},
       {"name":"product_berths_open","type":"bigint"},
-      {"name":"actual_loading_complete","type":"datetimenotz"}
+      {"name":"actual_loading_complete","type":"datetimenotz"},
+      {"name":"hours_after_laycan_end","type":"bigint"},
+      {"name":"missed_laycan","type":"bigint"}
     ],
     "userModified": true
   },
