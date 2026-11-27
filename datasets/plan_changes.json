@@ -121,7 +121,7 @@
       {"name":"change_reason","type":"string"},
       {"name":"laycan_flex_days","type":"bigint"}
     ],
-    "userModified": true
+    "userModified": false
   },
   "typeSystemVersion": "V2",
   "dkuProperties": [],
