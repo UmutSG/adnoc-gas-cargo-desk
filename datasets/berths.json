@@ -2,6 +2,7 @@
   "type": "UploadedFiles",
   "managed": false,
   "featureGroup": false,
+  "shortDesc": "Export berths: Das Island LNG B1/B2, Ruwais LPG B1/B2, Ruwais Sulphur B1 — product, max vessel size, loading time.",
   "formatType": "csv",
   "checklists": {
     "checklists": []
