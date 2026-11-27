@@ -6,7 +6,7 @@
   "rebuildBehavior": "EXPLICIT",
   "cleanTemporaryVersionsPostJob": false,
   "name": "Schedule Analyst",
-  "activeVersion": "v3",
+  "activeVersion": "v4",
   "inlineVersions": [
     {
       "versionId": "v1",
