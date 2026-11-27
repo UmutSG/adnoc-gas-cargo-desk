@@ -4,7 +4,9 @@
   "params": {
     "retrievalMode": "SINGLE_RECORD",
     "maxRecords": 5,
-    "datasetInteractionUserMode": "AS_TOOL_RUNNER"
+    "datasetInteractionUserMode": "AS_TOOL_RUNNER",
+    "datasetSmartName": "cargo_risk",
+    "datasetRef": "cargo_risk"
   },
   "dkuProperties": [],
   "singleInstance": false,
