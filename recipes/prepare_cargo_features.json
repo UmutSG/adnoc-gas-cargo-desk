@@ -74,6 +74,7 @@
     }
   },
   "labels": [],
+  "shortDesc": "Compute model features: vessel age, berth open flag, laycan month, ETA date.",
   "creationTag": {
     "versionNumber": 0,
     "lastModifiedBy": {
