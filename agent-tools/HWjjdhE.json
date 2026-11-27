@@ -40,6 +40,9 @@
   "singleInstance": false,
   "requireHumanApproval": false,
   "allowEditingInputs": false,
+  "additionalDescriptionForLLM": "Searches the ADNOC General Terms and Conditions knowledge bank: \u0027ADNOC GTC Crude Oil, Condensate and LPG (Jan 2023)\u0027 (file ADNOC_GTC_Crude_Condensate_LPG_Jan2023.pdf) and \u0027ADNOC GTC Sulphur (Jan 2023)\u0027 (file ADNOC_GTC_Sulphur_Jan2023.pdf). Input: a natural-language query with clause keywords (e.g. \u0027advance the Set Range ETA\u0027, \u0027Force Majeure notice\u0027). Each hit gives text (starts with the article number and title) and the source file; hits have no page numbers. No LNG contract terms are loaded.",
+  "description": "Searches the ADNOC General Terms and Conditions knowledge bank: \u0027ADNOC GTC Crude Oil, Condensate and LPG (Jan 2023)\u0027 (file ADNOC_GTC_Crude_Condensate_LPG_Jan2023.pdf) and \u0027ADNOC GTC Sulphur (Jan 2023)\u0027 (file ADNOC_GTC_Sulphur_Jan2023.pdf). Input: a natural-language query with clause keywords (e.g. \u0027advance the Set Range ETA\u0027, \u0027Force Majeure notice\u0027). Each hit gives text (starts with the article number and title) and the source file; hits have no page numbers. No LNG contract terms are loaded.",
+  "shortDesc": "Searches the ADNOC LPG and Sulphur GTC (Jan 2023) knowledge bank.",
   "creationTag": {
     "versionNumber": 0,
     "lastModifiedBy": {
