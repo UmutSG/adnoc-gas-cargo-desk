@@ -70,7 +70,9 @@
     },
     "lastModifiedOn": 1795778924845
   },
-  "tags": [],
+  "tags": [
+    "AgentOps"
+  ],
   "params": {
     "connection": "filesystem_managed",
     "path": "${projectKey}/cargo_desk_answers_scored",
