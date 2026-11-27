@@ -43,6 +43,7 @@
     }
   },
   "labels": [],
+  "shortDesc": "Evaluate the deployed delay model on the recent period (Sep–Nov 2026) with drift detection; each run appends to the evaluation store.",
   "creationTag": {
     "versionNumber": 0,
     "lastModifiedBy": {
