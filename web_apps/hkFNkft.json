@@ -58,6 +58,8 @@
     },
     "lastModifiedOn": 1795778768376
   },
+  "description": "Chat with the Cargo Desk: at-risk cargoes, berth plan changes, tank alarms, contract clauses (ADNOC LPG and Sulphur GTC) and what-if re-plans. Advisory only; notices are drafts, the scheduler decides.",
+  "shortDesc": "Agent Chat for the Cargo Desk coordinator agent (synthetic demo data).",
   "tags": [],
   "checklists": {
     "checklists": []
