@@ -41,6 +41,18 @@
     {
       "objectId": "prepare_cargo_features",
       "objectType": "RECIPE"
+    },
+    {
+      "objectId": "split_by_period",
+      "objectType": "RECIPE"
+    },
+    {
+      "objectId": "liftings_train",
+      "objectType": "DATASET"
+    },
+    {
+      "objectId": "liftings_recent",
+      "objectType": "DATASET"
     }
   ],
   "shared": [],
