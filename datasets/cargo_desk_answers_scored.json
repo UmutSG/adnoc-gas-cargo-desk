@@ -86,7 +86,18 @@
     }
   },
   "schema": {
-    "columns": [],
+    "columns": [
+      {"name":"totalToolExecutions","type":"int"},
+      {"name":"totalFailedToolExecutions","type":"int"},
+      {"name":"totalToolExecutionTimeSeconds","type":"double"},
+      {"name":"totalAgentCallExecutionTimeSeconds","type":"double"},
+      {"name":"totalTokens","type":"float"},
+      {"name":"estimatedCostDollars","type":"float"},
+      {"name":"dkuReconstructedInput","type":"string"},
+      {"name":"dkuParsedOutput","type":"string"},
+      {"name":"dkuParsedToolCalls","type":"string"},
+      {"name":"dkuParsedTrajectory","type":"string"}
+    ],
     "userModified": true
   },
   "typeSystemVersion": "V2",
