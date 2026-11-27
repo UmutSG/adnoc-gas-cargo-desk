@@ -24,7 +24,7 @@
       "zonesGraphForJobs": true,
       "respectTraversalOrder": false,
       "zonesManualPositioning": false,
-      "showFlowZoneDescriptions": false
+      "showFlowZoneDescriptions": true
     },
     "gitCommitMode": "AUTO",
     "disableAutomaticTriggers": false,
