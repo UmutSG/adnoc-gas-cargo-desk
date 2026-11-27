@@ -49,6 +49,18 @@
     {
       "objectId": "train_delay_risk_model",
       "objectType": "RECIPE"
+    },
+    {
+      "objectId": "split_by_period",
+      "objectType": "RECIPE"
+    },
+    {
+      "objectId": "liftings_train",
+      "objectType": "DATASET"
+    },
+    {
+      "objectId": "liftings_recent",
+      "objectType": "DATASET"
     }
   ],
   "shared": [],
