@@ -59,6 +59,31 @@
           }
         ]
       }
+    },
+    {
+      "metaType": "PROCESSOR",
+      "type": "ColumnsSelector",
+      "params": {
+        "columns": [
+          "cargo_id",
+          "product",
+          "buyer_id",
+          "buyer_name",
+          "country",
+          "contract_type",
+          "notice_hours",
+          "vessel_name",
+          "planned_berth",
+          "planned_date",
+          "optimised_berth",
+          "optimised_date",
+          "change_reason",
+          "notice_subject",
+          "notice_body"
+        ],
+        "keep": true,
+        "appliesTo": "COLUMNS"
+      }
     }
   ],
   "maxProcessedMemTableBytes": -1,
