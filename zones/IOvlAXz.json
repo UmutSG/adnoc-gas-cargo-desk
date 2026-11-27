@@ -4,6 +4,7 @@
   "items": [],
   "shared": [],
   "position": {},
+  "shortDesc": "Delay model predicts which cargoes miss their loading window; an optimiser re-assigns berths and days; GenAI drafts buyer notices. Outputs: cargo_risk, optimised_plan, plan_changes, buyer_notices.",
   "tags": [],
   "customFields": {},
   "checklists": {
