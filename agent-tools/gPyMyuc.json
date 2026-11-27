@@ -1,7 +1,9 @@
 {
   "name": "delay_risk_predict",
   "type": "ClassicalPredictionModelPredict",
-  "params": {},
+  "params": {
+    "smRef": "u6C5ATKj"
+  },
   "dkuProperties": [],
   "singleInstance": false,
   "requireHumanApproval": false,
