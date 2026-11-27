@@ -6,6 +6,10 @@
     {
       "objectId": "plan_changes",
       "objectType": "DATASET"
+    },
+    {
+      "objectId": "buyer_contracts",
+      "objectType": "DATASET"
     }
   ],
   "position": {},
