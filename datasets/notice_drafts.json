@@ -2,6 +2,7 @@
   "type": "Filesystem",
   "managed": true,
   "featureGroup": false,
+  "shortDesc": "Parsed notice drafts: subject and body per changed cargo, ready for scheduler review.",
   "formatType": "csv",
   "checklists": {
     "checklists": []
