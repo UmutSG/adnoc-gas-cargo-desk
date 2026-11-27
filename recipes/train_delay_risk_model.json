@@ -35,6 +35,7 @@
     }
   },
   "labels": [],
+  "shortDesc": "Train the delay model (visual ML, binary: missed laycan).",
   "creationTag": {
     "versionNumber": 0,
     "lastModifiedBy": {
