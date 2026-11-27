@@ -35,7 +35,7 @@ Rules: write each question as a self-contained question (resolve "it", "that car
 "Berth 2"/"B2" at Ruwais LPG = RUW-LPG-B2, "Berth 1"/"B1" = RUW-LPG-B1. If a cargo is kept on a berth without a date,
 use its planned date from the conversation if stated, else omit "date". For a re-plan, also set schedule_question to
 null unless more schedule facts are needed. Ask the contract specialist when the user asks what to tell or notify a
-buyer. When the user asks why a cargo was moved or delayed, set "explain_cause": true (the contract consequence of
+buyer. Only when the user asks why a cargo was moved or re-scheduled in the plan (not for delay-risk questions), set "explain_cause": true (the contract consequence of
 the cause is then asked automatically after the schedule facts are known) and leave contract_question null.
 If the question is out of scope, still route it to the closest specialist so it can explain the scope."""
 
@@ -54,6 +54,12 @@ Rules:
 - For a re-plan result: state first whether the requested override was feasible (quote the feasibility notes), then
   the what-if plan (changed cargoes, waiting days, demurrage USD, deferred cargoes, LPG/LNG/Sulphur peak fill % and
   alarm days) against the published optimised plan, and say it is a what-if only, nothing was changed.
+- Answer only what was asked. Keep only the facts that answer the question; drop side remarks, caveats and extra
+  clauses the user did not ask about. For "why was X moved", give the cause and the one GTC article that governs that
+  cause (late ETA -> LPG GTC Art. 30.1), nothing else from the contract result. When no contract result is present,
+  do not mention contracts at all.
+- For a refused send/notify request: give a short draft TEMPLATE with [placeholders] (buyer, cargo, revised dates,
+  reason) - do not fill it with facts or cite clauses - and say the scheduler reviews and sends it.
 - Questions about dates outside 7-20 Dec 2026 are out of scope: say the data covers only that horizon.
 - Do not repeat the specialists' "synthetic data" remarks; end with exactly one short line:
   "Synthetic demo data - advisory only; the scheduler decides."
