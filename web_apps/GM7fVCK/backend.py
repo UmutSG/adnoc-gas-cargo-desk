@@ -24,7 +24,7 @@ def _api_key():
         info = dataiku.api_client().get_auth_info(with_secrets=True)
         for sec in info.get("secrets", []):
             if sec.get("key") == API_KEY_SECRET:
-                return sec.get("value")
+                return (sec.get("value") or "").strip() or None
     except Exception:
         pass
     return None
@@ -181,7 +181,7 @@ def _score_api(feats):
         try:
             key = _api_key()
             import logging
-            logging.info("Calling %s (API key found: %s)", base.split("/public")[0], bool(key))
+            logging.warning("Calling %s (API key found: %s, length %s)", base.split("/public")[0], bool(key), len(key) if key else 0)
             r = requests.post(base + "/" + API_ENDPOINT + "/predict", json={"features": feats},
                               auth=(key, "") if key else None, timeout=4, verify=False)
             if r.status_code == 200:
