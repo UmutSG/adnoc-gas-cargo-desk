@@ -2,6 +2,7 @@
   "type": "UploadedFiles",
   "managed": false,
   "featureGroup": false,
+  "shortDesc": "Fictional buyers (12): product, term/spot, laycan flexibility days, notice hours, demurrage rate per day.",
   "formatType": "csv",
   "checklists": {
     "checklists": []
