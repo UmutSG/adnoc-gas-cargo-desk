@@ -236,7 +236,9 @@ def api_score():
         import logging
         logging.warning("API endpoint scoring failed, falling back to in-Dataiku scoring: %s", api_exc)
         try:
-            return jsonify({"probability": _score_local(feats), "path": "Scored in Dataiku",
+            prob = _score_local(feats)
+            logging.warning("API_FALLBACK_REASON: %s", api_exc)
+            return jsonify({"probability": prob, "path": "Scored in Dataiku",
                             "note": str(api_exc)[:160]})
         except Exception as exc:
             return jsonify({"error": "Scoring failed: %s" % exc, "api": str(api_exc)[:160]}), 500
