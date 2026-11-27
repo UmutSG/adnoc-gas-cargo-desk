@@ -4385,7 +4385,7 @@
     },
     "grid_search": true,
     "gridSearchParams": {
-      "mode": "KFOLD",
+      "mode": "SHUFFLE",
       "splitRatio": 0.8,
       "shuffleIterations": 1,
       "nFolds": 5,
