@@ -79,6 +79,7 @@
   "treatPerfMetricsFailureAsError": true,
   "outputExplanations": false,
   "overrideModelSpecifiedThreshold": false,
+  "enableDrift": true,
   "evaluationDatasetType": "CLASSIC",
   "sqlPipelineParams": {
     "pipelineAllowMerge": true,
