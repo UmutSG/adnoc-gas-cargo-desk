@@ -98,6 +98,7 @@
       "checks": []
     }
   },
+  "description": "Page images extracted by the embedding recipe (technical output).",
   "creationTag": {
     "versionNumber": 0,
     "lastModifiedBy": {
