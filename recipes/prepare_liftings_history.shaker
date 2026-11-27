@@ -47,6 +47,14 @@
         "expression": "if(hours_after_laycan_end \u003e 0, 1, 0)",
         "column": "missed_laycan"
       }
+    },
+    {
+      "metaType": "PROCESSOR",
+      "type": "CreateColumnWithGREL",
+      "params": {
+        "expression": "datePart(laycan_start, \"month\")",
+        "column": "laycan_month"
+      }
     }
   ],
   "maxProcessedMemTableBytes": -1,
