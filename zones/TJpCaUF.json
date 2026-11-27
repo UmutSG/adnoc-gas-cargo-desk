@@ -61,6 +61,10 @@
     {
       "objectId": "u6C5ATKj",
       "objectType": "SAVED_MODEL"
+    },
+    {
+      "objectId": "score_cargo_gold",
+      "objectType": "RECIPE"
     }
   ],
   "shared": [],
