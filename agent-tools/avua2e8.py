@@ -172,12 +172,24 @@ class ReplanBerths(BaseAgentTool):
         base_m, _ = _load()
         base_plan, _ = co.optimise(base_m)
         new_plan, _ = co.optimise(m, fixed=fixed, closed=closed)
-        result = {"scenario": "after (Ruwais LPG Berth 2 closed 2026-12-07 to 2026-12-10)",
+        what_if = _plan_metrics(m, new_plan, plan_after, d1, "what-if")
+        pub = base_plan.set_index("cargo_id")
+        diffs = []
+        for r in new_plan.itertuples():
+            pb, pd_ = pub.loc[r.cargo_id, "berth_id"], pub.loc[r.cargo_id, "load_day"]
+            if (r.berth_id, r.load_day) != (pb, pd_):
+                ch = next((x for x in what_if["changed_cargoes_vs_original_plan"] if x["cargo_id"] == r.cargo_id), {})
+                diffs.append({"cargo_id": r.cargo_id,
+                              "published_plan": f"{pb} {_date(pd_, d1) if pd_ == pd_ and pd_ is not None else 'deferred'}",
+                              "what_if": f"{r.berth_id} {_date(r.load_day, d1) if r.load_day == r.load_day and r.load_day is not None else 'deferred'}",
+                              "waiting_days": ch.get("waiting_days", 0), "demurrage_usd": ch.get("demurrage_usd", 0)})
+        result = {"differences_vs_published_optimised_plan": diffs,
+                  "scenario": "after (Ruwais LPG Berth 2 closed 2026-12-07 to 2026-12-10)",
                   "horizon": f"{_date(1, d1)} to {_date(H, d1)}",
                   "overrides_applied": {"keep_fixed": {k: [v[0], _date(v[1], d1)] for k, v in fixed.items()},
                                         "close_berths": [[b, _date(d, d1)] for b, d in sorted(closed)]},
                   "feasibility_notes": notes,
-                  "what_if_plan": _plan_metrics(m, new_plan, plan_after, d1, "what-if"),
+                  "what_if_plan": what_if,
                   "published_optimised_plan": {k: v for k, v in _plan_metrics(base_m, base_plan, co.simulate(base_m), d1, "optimised").items()
                                                if k != "changed_cargoes_vs_original_plan"},
                   "source": "cargo_optimizer (SciPy MILP) on cargo_risk, berths, berth_calendar, tanks, buyer_contracts; "
