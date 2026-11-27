@@ -14,6 +14,9 @@
   "singleInstance": false,
   "requireHumanApproval": false,
   "allowEditingInputs": false,
+  "additionalDescriptionForLLM": "Daily tank projection with peak/alarm summary (dataset tank_projection).",
+  "description": "Daily tank projection with peak/alarm summary (dataset tank_projection).",
+  "shortDesc": "Tank fill % per day and alarm summary for before / after / optimised (tank_projection).",
   "creationTag": {
     "versionNumber": 0,
     "lastModifiedBy": {
