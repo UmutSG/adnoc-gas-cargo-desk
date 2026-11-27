@@ -35,6 +35,7 @@
     }
   },
   "labels": [],
+  "shortDesc": "Prompt recipe: draft a schedule-change notice per changed cargo (subject + body, JSON). Drafts only.",
   "creationTag": {
     "versionNumber": 0,
     "lastModifiedBy": {
