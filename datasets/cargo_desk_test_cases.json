@@ -2,6 +2,8 @@
   "type": "Filesystem",
   "managed": true,
   "featureGroup": false,
+  "description": "Test cases of agent review \u0027Cargo Desk golden questions\u0027: query, key-fact reference answer, expectations (case ID + CRITICAL/NON-CRITICAL). Source of truth is the review; re-export after changing tests.",
+  "shortDesc": "Golden questions G1-G10 exported from the Cargo Desk agent review.",
   "formatType": "csv",
   "checklists": {
     "checklists": []
