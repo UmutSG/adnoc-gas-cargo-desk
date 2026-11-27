@@ -136,6 +136,9 @@ class ReplanBerths(BaseAgentTool):
             earliest = max(row.eta_day, row.ls_day, 1)
             latest = row.le_day + int(row.laycan_flex_days)
             is_open = lambda d: (b, d) in m["open"] and (b, d) not in closed
+            if not kf.get("date") and b == row.planned_berth:
+                kf = dict(kf, date=_date(row.planned_day, d1))     # "keep on its berth" = keep its planned slot
+                notes.append(f"No date given: using {cid}'s planned slot {b} {kf['date']}.")
             if kf.get("date"):
                 d = _day(kf["date"], d1)
                 problems = []
