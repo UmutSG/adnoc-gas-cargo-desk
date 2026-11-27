@@ -89,9 +89,9 @@
       {"name":"tank_id","type":"string"},
       {"name":"site","type":"string"},
       {"name":"product","type":"string"},
-      {"name":"capacity_t","type":"string"},
-      {"name":"opening_stock_t","type":"string"},
-      {"name":"daily_production_t","type":"string"}
+      {"name":"capacity_t","type":"bigint"},
+      {"name":"opening_stock_t","type":"bigint"},
+      {"name":"daily_production_t","type":"bigint"}
     ],
     "userModified": true
   },
