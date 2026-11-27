@@ -86,8 +86,20 @@
     }
   },
   "schema": {
-    "columns": [],
-    "userModified": true
+    "columns": [
+      {"name":"scenario","type":"string"},
+      {"name":"product","type":"string"},
+      {"name":"day","type":"bigint"},
+      {"name":"date","type":"string"},
+      {"name":"production_t","type":"bigint"},
+      {"name":"lifted_t","type":"bigint"},
+      {"name":"level_t","type":"bigint"},
+      {"name":"capacity_t","type":"bigint"},
+      {"name":"fill_pct","type":"double"},
+      {"name":"alarm_pct","type":"double"},
+      {"name":"above_alarm","type":"boolean"}
+    ],
+    "userModified": false
   },
   "typeSystemVersion": "V2",
   "dkuProperties": [],
