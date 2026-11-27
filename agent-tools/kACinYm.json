@@ -12,6 +12,9 @@
   "singleInstance": false,
   "requireHumanApproval": false,
   "allowEditingInputs": false,
+  "additionalDescriptionForLLM": "Cargoes changed by the published optimised plan (dataset plan_changes, disruption scenario, 4 rows). Get all rows with filter changed EQUALS \u0027True\u0027, or one cargo with cargo_id EQUALS \u0027C-118\u0027. Columns: planned_berth/date, optimised_berth/date, change_reason, eta, delay_risk, buyer_name, notice_hours, donothing_demurrage_usd, optimised_demurrage_usd.",
+  "description": "Cargoes changed by the published optimised plan (dataset plan_changes, disruption scenario, 4 rows). Get all rows with filter changed EQUALS \u0027True\u0027, or one cargo with cargo_id EQUALS \u0027C-118\u0027. Columns: planned_berth/date, optimised_berth/date, change_reason, eta, delay_risk, buyer_name, notice_hours, donothing_demurrage_usd, optimised_demurrage_usd.",
+  "shortDesc": "Changes in the optimised berth plan, with reasons (plan_changes).",
   "creationTag": {
     "versionNumber": 0,
     "lastModifiedBy": {
