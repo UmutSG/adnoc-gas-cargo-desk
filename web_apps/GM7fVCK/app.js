@@ -1,5 +1,5 @@
 // Cargo Schedule Risk Desk - front end. Display only: numbers come from the backend (governed datasets).
-var AGENT_CHAT_URL = ""; // TODO: native Agent Chat URL of the Cargo Desk agent (set when the agent is built)
+var AGENT_CHAT_URL = "https://dss-0695c1a1-a3e468a0-int2.gis-dataiker-2.getitstarted.dataiku.com/projects/ADNOCGAS_CARGODESK/webapps/hkFNkft/view"; // TODO: native Agent Chat URL of the Cargo Desk agent (set when the agent is built)
 
 (function () {
   var DATA = null, VIEW = "before", CURRENT = null;
