@@ -2,6 +2,7 @@
   "type": "Filesystem",
   "managed": true,
   "featureGroup": false,
+  "description": "Horizon cargoes scored by the delay model: probability of missing the laycan (proba_1) with explanations.",
   "shortDesc": "Horizon cargoes scored by the delay model: probability of missing the laycan (proba_1) with explanations.",
   "formatType": "csv",
   "checklists": {
