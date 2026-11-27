@@ -2,6 +2,7 @@
   "type": "Filesystem",
   "managed": true,
   "featureGroup": false,
+  "shortDesc": "Gold table: one row per horizon cargo and scenario with delay-model features (ETA vs laycan, wind, berth open, vessel age) and ETA date.",
   "formatType": "csv",
   "checklists": {
     "checklists": []
