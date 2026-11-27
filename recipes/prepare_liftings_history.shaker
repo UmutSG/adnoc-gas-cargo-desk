@@ -55,6 +55,14 @@
         "expression": "datePart(laycan_start, \"month\")",
         "column": "laycan_month"
       }
+    },
+    {
+      "metaType": "PROCESSOR",
+      "type": "CreateColumnWithGREL",
+      "params": {
+        "expression": "datePart(laycan_start, \"months\")",
+        "column": "laycan_month"
+      }
     }
   ],
   "maxProcessedMemTableBytes": -1,
