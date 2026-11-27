@@ -15,6 +15,18 @@ API_URLS = [
     "https://api-node-0695c1a1-1.api-h-node-0695c1a1.space-a3e468a0-int2.svc.cluster.local:12000/public/api/v1/cargo_delay_risk",
 ]
 API_ENDPOINT = "predict_delay"
+API_KEY_SECRET = "cargo_delay_api_key"   # user secret (Profile > Credentials > Other credentials); never hard-code the key
+
+
+def _api_key():
+    try:
+        info = dataiku.api_client().get_auth_info(with_secrets=True)
+        for sec in info.get("secrets", []):
+            if sec.get("key") == API_KEY_SECRET:
+                return sec.get("value")
+    except Exception:
+        pass
+    return None
 FEATURES = ["eta_vs_laycan_hours", "wind_forecast_kn", "berth_open", "product_berths_open",
             "vessel_age_years", "product", "laycan_month"]
 
@@ -166,8 +178,9 @@ def _score_api(feats):
     last = None
     for base in API_URLS:
         try:
+            key = _api_key()
             r = requests.post(base + "/" + API_ENDPOINT + "/predict", json={"features": feats},
-                              timeout=4, verify=False)
+                              auth=(key, "") if key else None, timeout=4, verify=False)
             if r.status_code == 200:
                 res = r.json().get("result", {})
                 probas = res.get("probas", {})
@@ -217,6 +230,8 @@ def api_score():
     try:
         return jsonify({"probability": _score_api(feats), "path": "Scored by API endpoint"})
     except Exception as api_exc:
+        import logging
+        logging.warning("API endpoint scoring failed, falling back to in-Dataiku scoring: %s", api_exc)
         try:
             return jsonify({"probability": _score_local(feats), "path": "Scored in Dataiku",
                             "note": str(api_exc)[:160]})
