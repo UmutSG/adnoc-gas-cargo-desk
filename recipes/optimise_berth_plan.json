@@ -54,6 +54,10 @@
         {
           "ref": "plan_changes",
           "appendMode": false
+        },
+        {
+          "ref": "tank_projection",
+          "appendMode": false
         }
       ]
     }
