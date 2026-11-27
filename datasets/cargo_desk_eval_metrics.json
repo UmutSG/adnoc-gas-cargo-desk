@@ -2,6 +2,8 @@
   "type": "Filesystem",
   "managed": true,
   "featureGroup": false,
+  "description": "Output of evaluate_cargo_desk_answers: one row of aggregate metrics per evaluation run; the same run is stored in the agent evaluation store agent_eval_store.",
+  "shortDesc": "Aggregate agent-evaluation metrics for the Cargo Desk.",
   "formatType": "csv",
   "checklists": {
     "checklists": []
