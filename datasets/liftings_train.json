@@ -2,6 +2,7 @@
   "type": "Filesystem",
   "managed": true,
   "featureGroup": false,
+  "description": "Liftings before Sep 2026 — delay model training set (time-ordered).",
   "shortDesc": "Liftings before Sep 2026 — delay model training set (time-ordered).",
   "formatType": "csv",
   "checklists": {
