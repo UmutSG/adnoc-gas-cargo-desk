@@ -30,6 +30,7 @@
     }
   },
   "labels": [],
+  "shortDesc": "Count open berths per scenario, day and product.",
   "creationTag": {
     "versionNumber": 0,
     "lastModifiedBy": {
