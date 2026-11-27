@@ -89,8 +89,8 @@
       {"name":"vessel_id","type":"string"},
       {"name":"vessel_name","type":"string"},
       {"name":"vessel_type","type":"string"},
-      {"name":"cargo_capacity_t","type":"string"},
-      {"name":"build_year","type":"string"},
+      {"name":"cargo_capacity_t","type":"bigint"},
+      {"name":"build_year","type":"bigint"},
       {"name":"operator","type":"string"}
     ],
     "userModified": true
