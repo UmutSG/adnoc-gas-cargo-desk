@@ -2,6 +2,7 @@
   "type": "UploadedFiles",
   "managed": false,
   "featureGroup": false,
+  "shortDesc": "Latest ship agent ETA and wind forecast per horizon cargo, for two scenarios: before (last week) and after (today).",
   "formatType": "csv",
   "checklists": {
     "checklists": []
