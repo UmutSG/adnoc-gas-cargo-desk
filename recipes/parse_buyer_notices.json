@@ -74,6 +74,7 @@
     }
   },
   "labels": [],
+  "shortDesc": "Parse the JSON draft into notice_subject and notice_body.",
   "creationTag": {
     "versionNumber": 0,
     "lastModifiedBy": {
