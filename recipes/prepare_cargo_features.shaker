@@ -55,6 +55,14 @@
         "expression": "datePart(laycan_start, \"months\")",
         "column": "laycan_month"
       }
+    },
+    {
+      "metaType": "PROCESSOR",
+      "type": "CreateColumnWithGREL",
+      "params": {
+        "expression": "datePart(reported_eta,\"years\") + \"-\" + if(datePart(reported_eta,\"months\")\u003c10,\"0\",\"\") + datePart(reported_eta,\"months\") + \"-\" + if(datePart(reported_eta,\"days\")\u003c10,\"0\",\"\") + datePart(reported_eta,\"days\")",
+        "column": "eta_date"
+      }
     }
   ],
   "maxProcessedMemTableBytes": -1,
