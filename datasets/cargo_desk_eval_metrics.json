@@ -93,6 +93,10 @@
     "columns": [
       {"name":"date","type":"date"},
       {"name":"sampleRowCount","type":"int"},
+      {"name":"answerRelevancy","type":"double"},
+      {"name":"Single-turn Conciseness","type":"double"},
+      {"name":"Grounded and cited","type":"double"},
+      {"name":"Boundaries","type":"double"},
       {"name":"averageToolExecutionsPerRow","type":"double"},
       {"name":"averageFailedToolExecutionsPerRow","type":"double"},
       {"name":"averageToolExecutionTimeSecondsPerRow","type":"double"},
