@@ -195,7 +195,7 @@ def _score_api(feats):
             last = "HTTP %s %s" % (r.status_code, r.text[:120])
         except Exception as exc:
             last = str(exc)[:120]
-    raise RuntimeError("API unreachable: %s" % last)
+    raise RuntimeError("API unreachable (key length %s): %s" % (len(_api_key() or ""), last))
 
 
 def _score_local(feats):
