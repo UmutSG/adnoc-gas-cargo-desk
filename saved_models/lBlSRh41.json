@@ -64,7 +64,12 @@
         "callerContextMode": "NONE"
       },
       "toolsUsingAgentSettings": {
-        "tools": [],
+        "tools": [
+          {
+            "toolRef": "HWjjdhE",
+            "disabled": false
+          }
+        ],
         "llmId": "openai:OpenAI:gpt-6-luna",
         "completionSettings": {
           "stopSequences": [],
