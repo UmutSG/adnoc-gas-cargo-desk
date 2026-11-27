@@ -2,6 +2,7 @@
   "type": "UploadedFiles",
   "managed": false,
   "featureGroup": false,
+  "description": "Cargo lifting programme (60 cargoes, 30 Nov–Jan): product, buyer, vessel, quantity, laycan, planned berth and date. Source: scheduling team.",
   "shortDesc": "Cargo lifting programme (60 cargoes, 30 Nov–Jan): product, buyer, vessel, quantity, laycan, planned berth and date. Source: scheduling team.",
   "formatType": "csv",
   "checklists": {
