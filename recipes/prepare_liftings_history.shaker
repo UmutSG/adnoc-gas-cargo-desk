@@ -39,6 +39,14 @@
         "expression": "diff(actual_loading_complete, laycan_end, \"hours\") - 23",
         "column": "hours_after_laycan_end"
       }
+    },
+    {
+      "metaType": "PROCESSOR",
+      "type": "CreateColumnWithGREL",
+      "params": {
+        "expression": "if(hours_after_laycan_end \u003e 0, 1, 0)",
+        "column": "missed_laycan"
+      }
     }
   ],
   "maxProcessedMemTableBytes": -1,
