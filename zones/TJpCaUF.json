@@ -1,7 +1,48 @@
 {
   "name": "02 · Data Preparation",
   "color": "#2ab1ac",
-  "items": [],
+  "items": [
+    {
+      "objectId": "liftings_features",
+      "objectType": "DATASET"
+    },
+    {
+      "objectId": "prepare_liftings_history",
+      "objectType": "RECIPE"
+    },
+    {
+      "objectId": "open_berths_by_day",
+      "objectType": "DATASET"
+    },
+    {
+      "objectId": "group_open_berths",
+      "objectType": "RECIPE"
+    },
+    {
+      "objectId": "cargo_details",
+      "objectType": "DATASET"
+    },
+    {
+      "objectId": "join_cargo_details",
+      "objectType": "RECIPE"
+    },
+    {
+      "objectId": "cargo_situation",
+      "objectType": "DATASET"
+    },
+    {
+      "objectId": "join_berth_situation",
+      "objectType": "RECIPE"
+    },
+    {
+      "objectId": "cargo_gold",
+      "objectType": "DATASET"
+    },
+    {
+      "objectId": "prepare_cargo_features",
+      "objectType": "RECIPE"
+    }
+  ],
   "shared": [],
   "position": {},
   "shortDesc": "Prepare history into model features; join programme with vessels, ETAs, berths and buyers; project daily tank levels. Outputs: cargo_gold, tank_projection.",
