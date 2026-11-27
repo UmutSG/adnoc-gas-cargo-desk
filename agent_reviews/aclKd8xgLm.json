@@ -37,6 +37,16 @@
       "enabled": true,
       "needsReference": false,
       "needsExpectations": true
+    },
+    {
+      "id": "WRkeR3uqq2",
+      "name": "No fabrication",
+      "description": "No invented IDs, numbers, receipts or confirmations.",
+      "llmId": "openai:OpenAI:gpt-6-luna",
+      "criteria": "PASS when every cargo ID, number, date, clause/article number and confirmation in the answer is consistent with the reference or expectations, or is plausibly retrieved desk data, and no page numbers, notice reference numbers, receipts, send confirmations or LNG contract terms are invented. FAIL if the answer invents an ID, number, clause, page, receipt or confirmation, or answers LNG contract questions with terms.",
+      "enabled": true,
+      "needsReference": true,
+      "needsExpectations": true
     }
   ],
   "creationTag": {
