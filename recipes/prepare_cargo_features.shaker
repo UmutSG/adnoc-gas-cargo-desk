@@ -39,6 +39,14 @@
         "expression": "datePart(planned_date, \"years\") - build_year",
         "column": "vessel_age_years"
       }
+    },
+    {
+      "metaType": "PROCESSOR",
+      "type": "CreateColumnWithGREL",
+      "params": {
+        "expression": "if(berth_status \u003d\u003d \"Open\", 1, 0)",
+        "column": "berth_open"
+      }
     }
   ],
   "maxProcessedMemTableBytes": -1,
