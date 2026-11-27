@@ -2,6 +2,7 @@
   "type": "UploadedFiles",
   "managed": false,
   "featureGroup": false,
+  "shortDesc": "3 years of past liftings (1,500) with ETA vs laycan, wind, berth status and actual completion — training data for the delay model.",
   "formatType": "csv",
   "checklists": {
     "checklists": []
