@@ -1,7 +1,12 @@
 {
   "name": "04 · Contract RAG",
   "color": "#2ab1ac",
-  "items": [],
+  "items": [
+    {
+      "objectId": "qjPviuQZ",
+      "objectType": "MANAGED_FOLDER"
+    }
+  ],
   "shared": [],
   "position": {},
   "shortDesc": "ADNOC public sales terms (LPG, sulphur) extracted and embedded into a knowledge bank the agents cite by clause.",
