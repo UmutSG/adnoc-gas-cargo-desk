@@ -89,8 +89,8 @@
       {"name":"berth_id","type":"string"},
       {"name":"site","type":"string"},
       {"name":"product","type":"string"},
-      {"name":"max_vessel_t","type":"string"},
-      {"name":"loading_hours","type":"string"}
+      {"name":"max_vessel_t","type":"bigint"},
+      {"name":"loading_hours","type":"bigint"}
     ],
     "userModified": true
   },
