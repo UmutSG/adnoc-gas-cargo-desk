@@ -100,7 +100,7 @@
           "$filterOptions": "CUSTOM",
           "conditions": []
         },
-        "expression": "laycan_start \u003c toDate(\"2026-09-01\", \"yyyy-MM-dd\")",
+        "expression": "datePart(laycan_start, \"years\") * 100 + datePart(laycan_start, \"months\") \u003c 202609",
         "distinct": false,
         "enabled": true
       },
