@@ -4,6 +4,7 @@
   "items": [],
   "shared": [],
   "position": {},
+  "shortDesc": "Inputs: lifting programme, history, vessels, ETAs, berths, berth calendar, tanks, buyer contracts (flat files). Purpose: the scheduling desk\u0027s source data.",
   "tags": [],
   "customFields": {},
   "checklists": {
