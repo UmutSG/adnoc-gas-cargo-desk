@@ -91,9 +91,9 @@
       {"name":"country","type":"string"},
       {"name":"product","type":"string"},
       {"name":"contract_type","type":"string"},
-      {"name":"laycan_flex_days","type":"string"},
-      {"name":"notice_hours","type":"string"},
-      {"name":"demurrage_usd_per_day","type":"string"}
+      {"name":"laycan_flex_days","type":"bigint"},
+      {"name":"notice_hours","type":"bigint"},
+      {"name":"demurrage_usd_per_day","type":"bigint"}
     ],
     "userModified": true
   },
