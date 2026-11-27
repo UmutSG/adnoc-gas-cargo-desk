@@ -74,6 +74,7 @@
     }
   },
   "labels": [],
+  "shortDesc": "Derive missed_laycan and hours late from actual completion vs laycan end; add laycan month.",
   "creationTag": {
     "versionNumber": 0,
     "lastModifiedBy": {
