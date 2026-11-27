@@ -2,6 +2,7 @@
   "type": "Filesystem",
   "managed": true,
   "featureGroup": false,
+  "description": "Cargoes the optimiser moves (after scenario) with the reason, buyer and notice terms.",
   "shortDesc": "Cargoes the optimiser moves (after scenario) with the reason, buyer and notice terms.",
   "formatType": "csv",
   "checklists": {
@@ -120,7 +121,7 @@
       {"name":"change_reason","type":"string"},
       {"name":"laycan_flex_days","type":"bigint"}
     ],
-    "userModified": false
+    "userModified": true
   },
   "typeSystemVersion": "V2",
   "dkuProperties": [],
