@@ -2,6 +2,8 @@
   "type": "Filesystem",
   "managed": true,
   "featureGroup": false,
+  "description": "Output of evaluate_cargo_desk_answers: per-question answer relevancy and LLM-judge traits (Grounded and cited, Boundaries, Single-turn Conciseness). No goal-accuracy metric: G8-G10 are refusal cases.",
+  "shortDesc": "Golden answers scored by the agent evaluation (per row).",
   "formatType": "csv",
   "checklists": {
     "checklists": []
