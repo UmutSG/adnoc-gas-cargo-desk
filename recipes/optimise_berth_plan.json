@@ -63,6 +63,7 @@
     }
   },
   "labels": [],
+  "shortDesc": "SciPy MILP re-plan: one ship per berth-day, ETA and laycan+flex windows, tank stock between heel and 95% alarm; minimises alarm days, deferrals, changes and demurrage. Also simulates \u0027do nothing\u0027 and projects tanks.",
   "creationTag": {
     "versionNumber": 0,
     "lastModifiedBy": {
