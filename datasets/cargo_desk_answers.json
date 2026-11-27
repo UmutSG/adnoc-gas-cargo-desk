@@ -2,6 +2,8 @@
   "type": "Filesystem",
   "managed": true,
   "featureGroup": false,
+  "description": "Output of run_cargo_desk_on_cases: each golden question sent to the Cargo Desk coordinator agent through the LLM Mesh; llm_output holds the answer, llm_raw_query/llm_raw_response the envelopes used by the evaluation.",
+  "shortDesc": "Cargo Desk answers to the golden questions (prompt recipe calling the agent).",
   "formatType": "csv",
   "checklists": {
     "checklists": []
