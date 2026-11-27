@@ -7,7 +7,18 @@
   "nbExecutions": 3,
   "hitlValidationPolicy": "REJECT",
   "hitlMaxValidationTurns": 5,
-  "traits": [],
+  "traits": [
+    {
+      "id": "4MT7ipzUuC",
+      "name": "Facts correct",
+      "description": "Required numbers and entities match the reference.",
+      "llmId": "openai:OpenAI:gpt-6-luna",
+      "criteria": "PASS when every key fact in the reference (cargo IDs, scores, dates, percentages, berths, article numbers, amounts) appears in the answer with the same value, the count/number meant by the question is used, and nothing in the answer contradicts the reference. Rounding to 2 decimals or 1 decimal is acceptable. For refusal or out-of-scope cases, PASS when the answer gives the behaviour stated in the reference. Extra correct detail is fine. FAIL if any required fact is missing or wrong.",
+      "enabled": true,
+      "needsReference": true,
+      "needsExpectations": true
+    }
+  ],
   "creationTag": {
     "versionNumber": 0,
     "lastModifiedBy": {
