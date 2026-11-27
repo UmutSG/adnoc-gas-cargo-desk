@@ -1,0 +1,31 @@
+{
+  "name": "adnoc_gtc_kb",
+  "managed": true,
+  "retrieverType": "VECTOR_STORE_BACKED",
+  "rebuildBehavior": "EXPLICIT",
+  "vectorStoreType": "CHROMA",
+  "embeddingLLMId": "openai:openai-md:text-embedding-3-small",
+  "distanceMetric": "DEFAULT",
+  "vectorIndexType": "DEFAULT",
+  "envSelection": {
+    "envMode": "EXPLICIT_ENV",
+    "envName": "INTERNAL_retrieval_augmented_generation_v1"
+  },
+  "containerExecSelection": {
+    "containerMode": "INHERIT"
+  },
+  "managedFolderId": "ADNOCGAS_CARGODESK.mFGJV1g1",
+  "multimodalColumn": "DKU_MULTIMODAL_CONTENT",
+  "creationTag": {
+    "versionNumber": 0,
+    "lastModifiedBy": {
+      "login": "umut.satir@dataiku.com"
+    },
+    "lastModifiedOn": 1795777235500
+  },
+  "tags": [],
+  "customFields": {},
+  "checklists": {
+    "checklists": []
+  }
+}

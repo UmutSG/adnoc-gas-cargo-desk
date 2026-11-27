@@ -1,0 +1,78 @@
+{
+  "type": "embed_documents",
+  "neverRecomputeExistingPartitions": false,
+  "params": {
+    "extractionMode": "MANAGED_VISUAL_ONLY",
+    "defaultVlmId": "openai:OpenAI:gpt-6-luna",
+    "defaultImageHandlingMode": "OCR_SCANNED",
+    "rules": [],
+    "allOtherRule": {
+      "actionToPerform": "DONOTEXTRACT",
+      "rawSettings": {
+        "ocrFileTypes": [
+          "PNG",
+          "JPG",
+          "PDF"
+        ],
+        "ocrEngine": "AUTO",
+        "ocrLanguages": "en",
+        "splitUnit": "SECTION"
+      },
+      "splittingSettings": {
+        "chunkSizeCharacters": 3000,
+        "chunkOverlapCharacters": 120
+      },
+      "storeInMultimodalColumn": "FULL_CONTENT",
+      "reExtractUnmodifiedDocuments": false
+    }
+  },
+  "customMeta": {
+    "kv": {}
+  },
+  "redispatchPartitioning": false,
+  "maxRunningActivities": 0,
+  "hashPropagationBehavior": "INHERIT",
+  "variables": {},
+  "dkuProperties": [],
+  "inputs": {
+    "main": {
+      "items": [
+        {
+          "ref": "qjPviuQZ",
+          "deps": []
+        }
+      ]
+    }
+  },
+  "outputs": {
+    "images": {
+      "items": [
+        {
+          "ref": "mFGJV1g1",
+          "appendMode": false
+        }
+      ]
+    },
+    "knowledge_bank": {
+      "items": [
+        {
+          "ref": "c0LDb6mH",
+          "appendMode": false
+        }
+      ]
+    }
+  },
+  "labels": [],
+  "creationTag": {
+    "versionNumber": 0,
+    "lastModifiedBy": {
+      "login": "umut.satir@dataiku.com"
+    },
+    "lastModifiedOn": 1795777235526
+  },
+  "tags": [],
+  "customFields": {},
+  "checklists": {
+    "checklists": []
+  }
+}
