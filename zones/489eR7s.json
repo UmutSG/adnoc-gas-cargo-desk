@@ -33,6 +33,14 @@
     {
       "objectId": "buyer_contracts",
       "objectType": "DATASET"
+    },
+    {
+      "objectId": "liftings_features",
+      "objectType": "DATASET"
+    },
+    {
+      "objectId": "prepare_liftings_history",
+      "objectType": "RECIPE"
     }
   ],
   "shared": [],
