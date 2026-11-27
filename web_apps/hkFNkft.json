@@ -1,8 +1,8 @@
 {
-  "type": "STANDARD",
+  "type": "webapp_agent-hub_agent-hub-light",
   "hasLegacyBackendURL": false,
   "params": {
-    "backendEnabled": false,
+    "backendEnabled": true,
     "enableJavascriptModules": false,
     "autoStartBackend": false,
     "hideJSSecurityPanel": false,
