@@ -1,7 +1,11 @@
 {
   "name": "delay_risk_api",
   "type": "ApiEndpoint",
-  "params": {},
+  "params": {
+    "deploymentId": "adnocgas-cargo-delay-risk",
+    "serviceId": "cargo_delay_risk",
+    "endpointId": "predict_delay"
+  },
   "dkuProperties": [],
   "singleInstance": false,
   "requireHumanApproval": false,
