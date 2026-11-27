@@ -15,19 +15,19 @@
       "objectType": "RECIPE"
     },
     {
-      "objectId": "cargo_desk_eval_metrics",
-      "objectType": "DATASET"
+      "objectId": "iUzi1UJe",
+      "objectType": "MODEL_EVALUATION_STORE"
     },
     {
       "objectId": "evaluate_cargo_desk_answers",
       "objectType": "RECIPE"
     },
     {
-      "objectId": "iUzi1UJe",
-      "objectType": "MODEL_EVALUATION_STORE"
+      "objectId": "cargo_desk_answers_scored",
+      "objectType": "DATASET"
     },
     {
-      "objectId": "cargo_desk_answers_scored",
+      "objectId": "cargo_desk_eval_metrics",
       "objectType": "DATASET"
     }
   ],
