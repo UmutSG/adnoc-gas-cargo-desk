@@ -46,6 +46,7 @@
     }
   },
   "labels": [],
+  "shortDesc": "Join nominated cargoes with ETA/weather reports (per scenario), vessels, buyer contracts and berths.",
   "creationTag": {
     "versionNumber": 0,
     "lastModifiedBy": {
