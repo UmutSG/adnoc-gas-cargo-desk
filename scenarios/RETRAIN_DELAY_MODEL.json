@@ -2,13 +2,6 @@
   "type": "step_based",
   "name": "RETRAIN_DELAY_MODEL",
   "active": false,
-  "creationTag": {
-    "versionNumber": 0,
-    "lastModifiedBy": {
-      "login": "umut.satir@dataiku.com"
-    },
-    "lastModifiedOn": 1795773107144
-  },
   "checklists": {
     "checklists": []
   },
@@ -21,7 +14,41 @@
   "triggers": [],
   "reporters": [],
   "params": {
-    "steps": []
+    "steps": [
+      {
+        "id": "build_2_true_d_liftings_train_d_liftings_recent",
+        "type": "build_flowitem",
+        "name": "Rebuild training and recent periods",
+        "enabled": true,
+        "alwaysShowComment": false,
+        "runConditionType": "RUN_IF_STATUS_MATCH",
+        "runConditionStatuses": [
+          "SUCCESS",
+          "WARNING"
+        ],
+        "resetScenarioStatus": false,
+        "delayBetweenRetries": 10,
+        "maxRetriesOnFail": 0,
+        "params": {
+          "builds": [
+            {
+              "type": "DATASET",
+              "itemId": "liftings_train"
+            },
+            {
+              "type": "DATASET",
+              "itemId": "liftings_recent"
+            }
+          ],
+          "jobType": "RECURSIVE_FORCED_BUILD",
+          "autoUpdateSchemaBeforeEachRecipeRun": false,
+          "stopAtFlowZoneBoundary": false,
+          "refreshHiveMetastore": true,
+          "handleWarningsAs": "WARNING",
+          "proceedOnFailure": false
+        }
+      }
+    ]
   },
   "automationLocal": false,
   "customFields": {},
