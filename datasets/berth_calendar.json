@@ -2,6 +2,7 @@
   "type": "UploadedFiles",
   "managed": false,
   "featureGroup": false,
+  "shortDesc": "Berth open/closed per day for the 14-day horizon, before and after Ruwais LPG Berth 2\u0027s urgent maintenance (closed 7–10 Dec).",
   "formatType": "csv",
   "checklists": {
     "checklists": []
