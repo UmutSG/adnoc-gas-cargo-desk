@@ -1,0 +1,126 @@
+{
+  "outputs": [
+    "prediction_correct"
+  ],
+  "limitSampling": true,
+  "imageDriftParams": {
+    "embeddingModelId": "vertex:vertex-ai-sofiane:multimodalembedding@001"
+  },
+  "modelVersionId": "",
+  "filterInputColumns": false,
+  "customMetrics": [],
+  "assignmentThreshold": 0.0,
+  "keptInputColumns": [],
+  "savedModelType": "DSS_MANAGED",
+  "treatDataDriftColumnHandling": false,
+  "predictionType": "BINARY_CLASSIFICATION",
+  "treatmentRatio": 0.0,
+  "individualExplanationParams": {
+    "drawInScoredSet": false,
+    "subChunkSize": 5000,
+    "method": "ICE",
+    "shapleyBackgroundSize": 100,
+    "nbExplanations": 3
+  },
+  "forcedClassifierThreshold": 0.0,
+  "sparkParams": {
+    "pipelineAllowMerge": true,
+    "sparkPreparedDFStorageLevel": "MEMORY_AND_DISK",
+    "pipelineAllowStart": true,
+    "sparkExecutionEngine": "SPARK_SUBMIT",
+    "sparkConf": {
+      "inheritConf": "default",
+      "conf": []
+    },
+    "sparkRepartitionNonHDFS": 1,
+    "sparkUseGlobalMetastore": false
+  },
+  "computePerTimeseriesMetrics": false,
+  "labels": [],
+  "selection": {
+    "useMemTable": false,
+    "filter": {
+      "distinct": false,
+      "enabled": false
+    },
+    "latestPartitionsN": 1,
+    "maxRecords": 10000,
+    "seed": 1337,
+    "ordering": {
+      "rules": [],
+      "enabled": false
+    },
+    "withinFirstN": -1,
+    "partitionSelectionMethod": "ALL",
+    "targetRatio": 0.02,
+    "maxReadUncompressedBytes": -1,
+    "samplingMethod": "FULL",
+    "ascending": true
+  },
+  "computeAssertions": false,
+  "outputModelMetadata": false,
+  "evaluationDatasetTypeDetected": "CLASSIC",
+  "skipScoring": false,
+  "metrics": [
+    "precision",
+    "recall",
+    "auc",
+    "averagePrecision",
+    "f1",
+    "accuracy",
+    "mcc",
+    "hammingLoss",
+    "logLoss",
+    "lift",
+    "calibrationLoss",
+    "customScore",
+    "costMatrixGain"
+  ],
+  "treatPerfMetricsFailureAsError": true,
+  "outputExplanations": false,
+  "overrideModelSpecifiedThreshold": false,
+  "evaluationDatasetType": "CLASSIC",
+  "sqlPipelineParams": {
+    "pipelineAllowMerge": true,
+    "pipelineAllowStart": true
+  },
+  "backendType": "PY_MEMORY",
+  "computePerTargetMetrics": false,
+  "dataDriftColumnHandling": {},
+  "taskType": "PREDICTION",
+  "textDriftParams": {
+    "embeddingModelId": "openai:OpenAI:text-embedding-3-large"
+  },
+  "hasImageDrift": false,
+  "pastTimestepsToInclude": -1,
+  "dontComputePerformance": false,
+  "outputProbaPercentiles": false,
+  "outputProbabilities": true,
+  "computePropensity": false,
+  "forceOriginalEngine": false,
+  "possibleCustomMetrics": [],
+  "treatDriftFailureAsError": true,
+  "treatmentAssignmentMode": "SAMPLE_RATIO_APPROX",
+  "gpuConfig": {
+    "disabledCapabilities": [],
+    "params": {
+      "perGPUMemoryFraction": 0.5,
+      "gpuAllowGrowth": false,
+      "useGpu": false,
+      "gpuList": [
+        0
+      ]
+    }
+  },
+  "customEvaluationMetrics": [],
+  "mlFlowOutputStyle": "RAW",
+  "driftConfidenceLevel": 0.95,
+  "needsInputDataFolder": false,
+  "hasTextDrift": false,
+  "pythonBatchSize": 100000,
+  "filterApiLogsOnSmvId": false,
+  "assignTreatment": false,
+  "refitModel": false,
+  "maxNbForecastHorizons": 0,
+  "batchSize": 100
+}
