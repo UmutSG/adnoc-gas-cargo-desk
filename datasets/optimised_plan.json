@@ -2,6 +2,7 @@
   "type": "Filesystem",
   "managed": true,
   "featureGroup": false,
+  "description": "One row per cargo and scenario: delay risk, at-risk flag (≥ risk_threshold), planned vs do-nothing vs optimised berth/day, waiting days, demurrage.",
   "shortDesc": "One row per cargo and scenario: delay risk, at-risk flag (≥ risk_threshold), planned vs do-nothing vs optimised berth/day, waiting days, demurrage.",
   "formatType": "csv",
   "checklists": {
@@ -121,7 +122,7 @@
       {"name":"change_reason","type":"string"},
       {"name":"laycan_flex_days","type":"bigint"}
     ],
-    "userModified": false
+    "userModified": true
   },
   "typeSystemVersion": "V2",
   "dkuProperties": [],
