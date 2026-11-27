@@ -1,0 +1,25 @@
+{
+  "name": "buyer_contract_lookup",
+  "type": "DatasetRowLookup",
+  "params": {
+    "retrievalMode": "SINGLE_RECORD",
+    "maxRecords": 5,
+    "datasetInteractionUserMode": "AS_TOOL_RUNNER"
+  },
+  "dkuProperties": [],
+  "singleInstance": false,
+  "requireHumanApproval": false,
+  "allowEditingInputs": false,
+  "creationTag": {
+    "versionNumber": 0,
+    "lastModifiedBy": {
+      "login": "umut.satir@dataiku.com"
+    },
+    "lastModifiedOn": 1795778116288
+  },
+  "tags": [],
+  "customFields": {},
+  "checklists": {
+    "checklists": []
+  }
+}
