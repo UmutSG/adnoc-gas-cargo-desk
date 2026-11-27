@@ -2,6 +2,7 @@
   "type": "Filesystem",
   "managed": true,
   "featureGroup": false,
+  "description": "Cargo details plus planned-berth status (open/closed) and open berths for the product that day.",
   "shortDesc": "Cargo details plus planned-berth status (open/closed) and open berths for the product that day.",
   "formatType": "csv",
   "checklists": {
