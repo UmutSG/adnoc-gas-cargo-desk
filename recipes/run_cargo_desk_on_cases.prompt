@@ -28,9 +28,16 @@
     "streamingDisabled": false,
     "chatMessages": {},
     "structuredPromptExamples": [],
-    "textPromptTemplateInputs": [],
+    "textPromptTemplate": "{{query}}",
+    "textPromptTemplateInputs": [
+      {
+        "datasetColumnName": "query",
+        "name": "query",
+        "type": "TEXT"
+      }
+    ],
     "debugEventsEnabled": false,
-    "promptMode": "PROMPT_TEMPLATE_STRUCTURED"
+    "promptMode": "PROMPT_TEMPLATE_TEXT"
   },
   "performFiltering": false
 }
