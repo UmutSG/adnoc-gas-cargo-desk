@@ -2,10 +2,10 @@
   "type": "STANDARD",
   "hasLegacyBackendURL": false,
   "params": {
-    "backendEnabled": false,
+    "backendEnabled": true,
     "enableJavascriptModules": false,
-    "autoStartBackend": false,
-    "hideJSSecurityPanel": false,
+    "autoStartBackend": true,
+    "hideJSSecurityPanel": true,
     "hideWebAppConfig": false,
     "envSelection": {
       "envMode": "INHERIT"
@@ -58,6 +58,7 @@
     },
     "lastModifiedOn": 1795773573886
   },
+  "description": "Cargo Schedule Risk Desk for ADNOC Gas export scheduling: before / after closure / optimised plan, berth timeline, tank projection, cargo risk drawer with notice draft and what-if scoring. Read-only; approvals simulated.",
   "tags": [],
   "checklists": {
     "checklists": []
