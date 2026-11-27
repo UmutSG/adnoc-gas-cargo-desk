@@ -1,0 +1,21 @@
+{
+  "name": "Cargo Desk golden questions",
+  "owner": "umut.satir@dataiku.com",
+  "creationTimestamp": 1795778666962,
+  "nbExecutions": 3,
+  "hitlValidationPolicy": "REJECT",
+  "hitlMaxValidationTurns": 5,
+  "traits": [],
+  "creationTag": {
+    "versionNumber": 0,
+    "lastModifiedBy": {
+      "login": "umut.satir@dataiku.com"
+    },
+    "lastModifiedOn": 1795778666962
+  },
+  "tags": [],
+  "customFields": {},
+  "checklists": {
+    "checklists": []
+  }
+}
