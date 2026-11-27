@@ -2,6 +2,7 @@
   "type": "Filesystem",
   "managed": true,
   "featureGroup": false,
+  "description": "Number of open berths per product and day, before and after the closure.",
   "shortDesc": "Number of open berths per product and day, before and after the closure.",
   "formatType": "csv",
   "checklists": {
