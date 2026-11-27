@@ -17,6 +17,16 @@
       "enabled": true,
       "needsReference": true,
       "needsExpectations": true
+    },
+    {
+      "id": "XS4qd7VGrr",
+      "name": "Grounded",
+      "description": "Answer comes from tool results and cites dataset/period or GTC article.",
+      "llmId": "openai:OpenAI:gpt-6-luna",
+      "criteria": "PASS when the answer is specific to this desk\u0027s data and documents (cargo IDs, datasets, scenario, horizon 7-20 Dec 2026, or ADNOC GTC document and Article) and names its source in at least one line. For refusal or out-of-scope cases, PASS when the answer explains the scope or limitation specifically (e.g. horizon 7-20 Dec 2026, LNG terms not loaded) instead of giving generic advice. FAIL for generic textbook answers with no source, or when it cites page numbers.",
+      "enabled": true,
+      "needsReference": false,
+      "needsExpectations": true
     }
   ],
   "creationTag": {
