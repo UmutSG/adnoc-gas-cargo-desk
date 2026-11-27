@@ -50,6 +50,10 @@
         {
           "ref": "optimised_plan",
           "appendMode": false
+        },
+        {
+          "ref": "plan_changes",
+          "appendMode": false
         }
       ]
     }
