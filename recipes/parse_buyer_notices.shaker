@@ -43,6 +43,22 @@
         "flattenArrays": false,
         "separator": "_"
       }
+    },
+    {
+      "metaType": "PROCESSOR",
+      "type": "ColumnRenamer",
+      "params": {
+        "renamings": [
+          {
+            "from": "llm_output_subject",
+            "to": "notice_subject"
+          },
+          {
+            "from": "llm_output_body",
+            "to": "notice_body"
+          }
+        ]
+      }
     }
   ],
   "maxProcessedMemTableBytes": -1,
