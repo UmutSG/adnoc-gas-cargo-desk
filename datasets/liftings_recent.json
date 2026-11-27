@@ -2,6 +2,7 @@
   "type": "Filesystem",
   "managed": true,
   "featureGroup": false,
+  "shortDesc": "Liftings Sep–Nov 2026 — the \u0027new period\u0027 the model never saw; used to monitor performance and drift.",
   "formatType": "csv",
   "checklists": {
     "checklists": []
