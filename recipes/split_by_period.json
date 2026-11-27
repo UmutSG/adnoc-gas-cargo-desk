@@ -34,6 +34,7 @@
     }
   },
   "labels": [],
+  "shortDesc": "Split history by period: before Sep 2026 \u003d training; Sep–Nov 2026 \u003d recent period for monitoring.",
   "creationTag": {
     "versionNumber": 0,
     "lastModifiedBy": {
