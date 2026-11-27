@@ -5,8 +5,9 @@
     "weightMethod": "CLASS_WEIGHT"
   },
   "time": {
-    "enabled": false,
-    "ascending": true
+    "enabled": true,
+    "ascending": true,
+    "timeVariable": "laycan_start"
   },
   "calibration": {
     "calibrationMethod": "NO_CALIBRATION",
@@ -4385,7 +4386,7 @@
     },
     "grid_search": true,
     "gridSearchParams": {
-      "mode": "SHUFFLE",
+      "mode": "TIME_SERIES_SINGLE_SPLIT",
       "splitRatio": 0.8,
       "shuffleIterations": 1,
       "nFolds": 5,
@@ -4426,7 +4427,7 @@
   "targetVariable": "missed_laycan",
   "splitParams": {
     "ttPolicy": "SPLIT_SINGLE_DATASET",
-    "ssdSplitMode": "RANDOM",
+    "ssdSplitMode": "SORTED",
     "splitBeforePrepare": true,
     "ssdSelection": {
       "useMemTable": false,
@@ -4452,6 +4453,7 @@
     "ssdStratified": false,
     "ssdGrouped": false,
     "ssdSeed": 1337,
+    "ssdColumn": "laycan_start",
     "testOnLargerValues": true,
     "streamAll": false,
     "kfold": false,
