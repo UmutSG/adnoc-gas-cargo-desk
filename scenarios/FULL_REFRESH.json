@@ -2,13 +2,6 @@
   "type": "step_based",
   "name": "FULL_REFRESH",
   "active": false,
-  "creationTag": {
-    "versionNumber": 0,
-    "lastModifiedBy": {
-      "login": "umut.satir@dataiku.com"
-    },
-    "lastModifiedOn": 1795773112640
-  },
   "checklists": {
     "checklists": []
   },
@@ -21,7 +14,28 @@
   "triggers": [],
   "reporters": [],
   "params": {
-    "steps": []
+    "steps": [
+      {
+        "id": "run_scenario_null.REFRESH",
+        "type": "run_scenario",
+        "name": "Run REFRESH",
+        "enabled": true,
+        "alwaysShowComment": false,
+        "runConditionType": "RUN_IF_STATUS_MATCH",
+        "runConditionStatuses": [
+          "SUCCESS",
+          "WARNING"
+        ],
+        "resetScenarioStatus": false,
+        "delayBetweenRetries": 10,
+        "maxRetriesOnFail": 0,
+        "params": {
+          "scenarioId": "REFRESH",
+          "handleWarningsAs": "WARNING",
+          "proceedOnFailure": false
+        }
+      }
+    ]
   },
   "automationLocal": false,
   "customFields": {},
