@@ -16,7 +16,7 @@
     }
   },
   "rawResponseOutputMode": "RAW_WITHOUT_TRACES",
-  "llmId": "openai:OpenAI:gpt-5.2",
+  "llmId": "openai:OpenAI:gpt-6-luna",
   "prompt": {
     "guardrailsPipelineSettings": {
       "guardrails": []
