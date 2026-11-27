@@ -2,8 +2,8 @@
   "name": "plan_changes_lookup",
   "type": "DatasetRowLookup",
   "params": {
-    "retrievalMode": "SINGLE_RECORD",
-    "maxRecords": 5,
+    "retrievalMode": "MULTIPLE_RECORDS",
+    "maxRecords": 20,
     "datasetInteractionUserMode": "AS_TOOL_RUNNER",
     "datasetSmartName": "plan_changes",
     "datasetRef": "plan_changes"
