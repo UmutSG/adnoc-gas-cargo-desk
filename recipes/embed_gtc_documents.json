@@ -2,7 +2,7 @@
   "type": "embed_documents",
   "neverRecomputeExistingPartitions": false,
   "params": {
-    "extractionMode": "MANAGED_VISUAL_ONLY",
+    "extractionMode": "MANAGED_TEXT_ONLY",
     "defaultVlmId": "openai:OpenAI:gpt-6-luna",
     "defaultImageHandlingMode": "OCR_SCANNED",
     "rules": [],

@@ -1,8 +1,8 @@
 {
   "userDefinedMetadataColumns": [],
   "metadataColumns": [],
-  "chunkOverlapCharacters": 120,
-  "chunkSizeCharacters": 3000,
+  "chunkOverlapCharacters": 200,
+  "chunkSizeCharacters": 1600,
   "clearVectorStore": false,
   "inferWithPandas": false,
   "vectorStoreUpdateMethod": "SMART_OVERWRITE",
