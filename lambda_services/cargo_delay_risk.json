@@ -1,0 +1,40 @@
+{
+  "name": null,
+  "error": null,
+  "endpoints": [],
+  "authMethod": "API_KEYS",
+  "authRealm": {
+    "id": null,
+    "queryKeys": [
+      {
+        "id": "DEFAULT_KEY",
+        "key": "e:AES:X3:8xRdweWNPJBsZ7oQvh/Ovk3xkz8vhi/xovOu3/Dh2swIufXNoYuyIMZ+wcnQlKtrqYahJCtCmmgnCesn",
+        "label": "Default API key",
+        "description": null,
+        "createdOn": 1795773164318,
+        "createdBy": "umut.satir@dataiku.com"
+      }
+    ]
+  },
+  "oauth2Config": null,
+  "deploymentMonitoring": [],
+  "typeBadges": {},
+  "releaseNotes": null,
+  "description": null,
+  "shortDesc": null,
+  "creationTag": {
+    "versionNumber": 0,
+    "lastModifiedBy": {
+      "login": "umut.satir@dataiku.com"
+    },
+    "lastModifiedOn": 1795773164319,
+    "extendedProperties": null
+  },
+  "versionTag": null,
+  "cobuildTags": null,
+  "tags": [],
+  "customFields": {},
+  "checklists": {
+    "checklists": []
+  }
+}
