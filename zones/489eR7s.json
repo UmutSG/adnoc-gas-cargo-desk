@@ -41,6 +41,14 @@
     {
       "objectId": "prepare_liftings_history",
       "objectType": "RECIPE"
+    },
+    {
+      "objectId": "group_open_berths",
+      "objectType": "RECIPE"
+    },
+    {
+      "objectId": "open_berths_by_day",
+      "objectType": "DATASET"
     }
   ],
   "shared": [],
