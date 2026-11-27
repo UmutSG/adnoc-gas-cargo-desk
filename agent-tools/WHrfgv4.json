@@ -2,8 +2,8 @@
   "name": "buyer_contract_lookup",
   "type": "DatasetRowLookup",
   "params": {
-    "retrievalMode": "SINGLE_RECORD",
-    "maxRecords": 5,
+    "retrievalMode": "MULTIPLE_RECORDS",
+    "maxRecords": 12,
     "datasetInteractionUserMode": "AS_TOOL_RUNNER",
     "datasetSmartName": "buyer_contracts",
     "datasetRef": "buyer_contracts"
