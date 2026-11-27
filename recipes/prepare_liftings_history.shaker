@@ -31,7 +31,16 @@
   "columnOrder": [],
   "columnUseScientificNotationByName": {},
   "exploreUIParams": {},
-  "steps": [],
+  "steps": [
+    {
+      "metaType": "PROCESSOR",
+      "type": "CreateColumnWithGREL",
+      "params": {
+        "expression": "diff(actual_loading_complete, laycan_end, \"hours\") - 23",
+        "column": "hours_after_laycan_end"
+      }
+    }
+  ],
   "maxProcessedMemTableBytes": -1,
   "previewMode": "ALL_ROWS",
   "vizSampling": {
