@@ -1,14 +1,38 @@
 {
-  "name": null,
+  "name": "cargo_delay_risk",
   "error": null,
-  "endpoints": [],
+  "endpoints": [
+    {
+      "modelRef": "u6C5ATKj",
+      "useJava": true,
+      "computePropensity": false,
+      "outputExplanations": false,
+      "individualExplanationParams": {
+        "method": "ICE",
+        "nbExplanations": 3,
+        "drawInScoredSet": false,
+        "subChunkSize": 5000,
+        "shapleyBackgroundSize": 100
+      },
+      "mlFlowOutputStyle": "PARSED",
+      "testQueries": [],
+      "enrichMapping": [],
+      "healthCheckQueries": [],
+      "returnPostEnrichData": false,
+      "auditPostEnrichData": false,
+      "id": "predict_delay",
+      "type": "STD_PREDICTION",
+      "tags": [],
+      "openAPI": null
+    }
+  ],
   "authMethod": "API_KEYS",
   "authRealm": {
     "id": null,
     "queryKeys": [
       {
         "id": "DEFAULT_KEY",
-        "key": "e:AES:X3:8xRdweWNPJBsZ7oQvh/Ovk3xkz8vhi/xovOu3/Dh2swIufXNoYuyIMZ+wcnQlKtrqYahJCtCmmgnCesn",
+        "key": "e:AES:X3:Wbm7UiQYrFKEp+o6zE/fRh1bz+MLZbJGAkQN396MDvhwFssHQGSgCnc0k11DrejcNBB3lGylVzb8aM9l",
         "label": "Default API key",
         "description": null,
         "createdOn": 1795773164318,
@@ -18,7 +42,11 @@
   },
   "oauth2Config": null,
   "deploymentMonitoring": [],
-  "typeBadges": {},
+  "typeBadges": {
+    "ML": [
+      "predict_delay"
+    ]
+  },
   "releaseNotes": null,
   "description": null,
   "shortDesc": null,
