@@ -1,6 +1,7 @@
 {
   "name": "Cargo Desk golden questions",
   "agentSmartId": "G1fVdPUc",
+  "agentVersion": "v6",
   "owner": "umut.satir@dataiku.com",
   "helperLLMId": "openai:OpenAI:gpt-6-luna",
   "creationTimestamp": 1795778666962,
