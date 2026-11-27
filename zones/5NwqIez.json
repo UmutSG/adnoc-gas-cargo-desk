@@ -5,6 +5,18 @@
     {
       "objectId": "qjPviuQZ",
       "objectType": "MANAGED_FOLDER"
+    },
+    {
+      "objectId": "embed_gtc_documents",
+      "objectType": "RECIPE"
+    },
+    {
+      "objectId": "mFGJV1g1",
+      "objectType": "MANAGED_FOLDER"
+    },
+    {
+      "objectId": "c0LDb6mH",
+      "objectType": "RETRIEVABLE_KNOWLEDGE"
     }
   ],
   "shared": [],
