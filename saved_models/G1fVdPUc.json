@@ -6,7 +6,7 @@
   "rebuildBehavior": "EXPLICIT",
   "cleanTemporaryVersionsPostJob": false,
   "name": "Cargo Desk",
-  "activeVersion": "v4",
+  "activeVersion": "v5",
   "inlineVersions": [
     {
       "versionId": "v1",
