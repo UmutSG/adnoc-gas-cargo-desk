@@ -2,6 +2,7 @@
   "type": "Filesystem",
   "managed": true,
   "featureGroup": false,
+  "description": "Daily stock per product for before / after (do nothing) / optimised plans vs the 95% high-level alarm.",
   "shortDesc": "Daily stock per product for before / after (do nothing) / optimised plans vs the 95% high-level alarm.",
   "formatType": "csv",
   "checklists": {
@@ -100,7 +101,7 @@
       {"name":"alarm_pct","type":"double"},
       {"name":"above_alarm","type":"boolean"}
     ],
-    "userModified": false
+    "userModified": true
   },
   "typeSystemVersion": "V2",
   "dkuProperties": [],
