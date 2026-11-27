@@ -2,6 +2,7 @@
   "type": "Filesystem",
   "managed": true,
   "featureGroup": false,
+  "shortDesc": "Horizon cargoes × scenario with ETA/weather report, vessel, buyer contract and berth details.",
   "formatType": "csv",
   "checklists": {
     "checklists": []
