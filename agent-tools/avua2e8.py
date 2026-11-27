@@ -175,7 +175,8 @@ class ReplanBerths(BaseAgentTool):
                                         "close_berths": [[b, _date(d, d1)] for b, d in sorted(closed)]},
                   "feasibility_notes": notes,
                   "what_if_plan": _plan_metrics(m, new_plan, plan_after, d1, "what-if"),
-                  "published_optimised_plan": _plan_metrics(base_m, base_plan, co.simulate(base_m), d1, "optimised"),
+                  "published_optimised_plan": {k: v for k, v in _plan_metrics(base_m, base_plan, co.simulate(base_m), d1, "optimised").items()
+                                               if k != "changed_cargoes_vs_original_plan"},
                   "source": "cargo_optimizer (SciPy MILP) on cargo_risk, berths, berth_calendar, tanks, buyer_contracts; "
                             "advisory what-if only, nothing saved."}
         return result
