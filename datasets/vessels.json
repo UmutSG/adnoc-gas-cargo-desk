@@ -2,6 +2,7 @@
   "type": "UploadedFiles",
   "managed": false,
   "featureGroup": false,
+  "shortDesc": "Fictional fleet (40): LNG carriers, VLGC/MGC gas carriers, Supramax bulk carriers; capacity, build year, operator.",
   "formatType": "csv",
   "checklists": {
     "checklists": []
