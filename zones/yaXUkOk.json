@@ -1,7 +1,36 @@
 {
   "name": "07 · AgentOps",
   "color": "#2ab1ac",
-  "items": [],
+  "items": [
+    {
+      "objectId": "cargo_desk_test_cases",
+      "objectType": "DATASET"
+    },
+    {
+      "objectId": "cargo_desk_answers",
+      "objectType": "DATASET"
+    },
+    {
+      "objectId": "run_cargo_desk_on_cases",
+      "objectType": "RECIPE"
+    },
+    {
+      "objectId": "cargo_desk_eval_metrics",
+      "objectType": "DATASET"
+    },
+    {
+      "objectId": "evaluate_cargo_desk_answers",
+      "objectType": "RECIPE"
+    },
+    {
+      "objectId": "iUzi1UJe",
+      "objectType": "MODEL_EVALUATION_STORE"
+    },
+    {
+      "objectId": "cargo_desk_answers_scored",
+      "objectType": "DATASET"
+    }
+  ],
   "shared": [],
   "position": {},
   "shortDesc": "Agent review test cases run through the Cargo Desk; agent evaluation scores answers into an evaluation store.",
