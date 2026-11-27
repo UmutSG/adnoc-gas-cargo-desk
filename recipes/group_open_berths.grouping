@@ -6,111 +6,29 @@
   "keys": [
     {
       "column": "scenario"
+    },
+    {
+      "column": "date"
+    },
+    {
+      "column": "product"
     }
   ],
   "values": [
     {
-      "last": false,
-      "max": false,
-      "firstLastNotNull": false,
-      "column": "berth_id",
-      "count": false,
-      "sum": false,
-      "concat": false,
       "mode": false,
-      "concatDistinct": false,
-      "sum2": false,
       "min": false,
       "countDistinct": false,
       "avg": false,
-      "median": false,
-      "stddev": false,
-      "modeMultiple": false,
-      "modeIncludeNulls": false,
-      "first": false
-    },
-    {
-      "last": false,
       "max": false,
-      "firstLastNotNull": false,
-      "column": "product",
+      "column": "is_open",
       "count": false,
-      "sum": false,
+      "sum": true,
       "concat": false,
-      "mode": false,
-      "concatDistinct": false,
-      "sum2": false,
-      "min": false,
-      "countDistinct": false,
-      "avg": false,
-      "median": false,
-      "stddev": false,
-      "modeMultiple": false,
-      "modeIncludeNulls": false,
-      "first": false
-    },
-    {
-      "last": false,
-      "max": false,
-      "firstLastNotNull": false,
-      "column": "date",
-      "count": false,
-      "sum": false,
-      "concat": false,
-      "mode": false,
-      "concatDistinct": false,
-      "sum2": false,
-      "min": false,
-      "countDistinct": false,
-      "avg": false,
-      "median": false,
-      "stddev": false,
-      "modeMultiple": false,
-      "modeIncludeNulls": false,
-      "first": false
-    },
-    {
-      "last": false,
-      "max": false,
-      "firstLastNotNull": false,
-      "column": "berth_status",
-      "count": false,
-      "sum": false,
-      "concat": false,
-      "mode": false,
-      "concatDistinct": false,
-      "sum2": false,
-      "min": false,
-      "countDistinct": false,
-      "avg": false,
-      "median": false,
-      "stddev": false,
-      "modeMultiple": false,
-      "modeIncludeNulls": false,
-      "first": false
-    },
-    {
-      "last": false,
-      "max": false,
-      "firstLastNotNull": false,
-      "column": "reason",
-      "count": false,
-      "sum": false,
-      "concat": false,
-      "mode": false,
-      "concatDistinct": false,
-      "sum2": false,
-      "min": false,
-      "countDistinct": false,
-      "avg": false,
-      "median": false,
-      "stddev": false,
-      "modeMultiple": false,
-      "modeIncludeNulls": false,
-      "first": false
+      "stddev": false
     }
   ],
-  "globalCount": true,
+  "globalCount": false,
   "engineParams": {
     "hive": {
       "skipPrerunValidate": false,
@@ -153,7 +71,17 @@
     }
   },
   "enlargeYourBits": true,
-  "computedColumns": [],
+  "outputColumnNameOverrides": {
+    "is_open_sum": "product_berths_open"
+  },
+  "computedColumns": [
+    {
+      "mode": "GREL",
+      "name": "is_open",
+      "expr": "if(berth_status\u003d\u003d\"Open\",1,0)",
+      "type": "bigint"
+    }
+  ],
   "postFilter": {
     "distinct": false,
     "enabled": false
