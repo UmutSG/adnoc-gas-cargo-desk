@@ -38,6 +38,7 @@
     }
   },
   "labels": [],
+  "shortDesc": "Add the planned berth\u0027s status that day and the number of open berths for the product.",
   "creationTag": {
     "versionNumber": 0,
     "lastModifiedBy": {
