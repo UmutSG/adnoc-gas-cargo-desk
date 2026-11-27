@@ -63,6 +63,7 @@
     }
   },
   "labels": [],
+  "shortDesc": "Extract text from the GTC PDFs, chunk (1,600 chars, 200 overlap) and embed into the knowledge bank. Note: extraction can time out on the 70-page PDFs — re-run if the bank is empty.",
   "creationTag": {
     "versionNumber": 0,
     "lastModifiedBy": {
