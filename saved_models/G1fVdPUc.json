@@ -1321,6 +1321,225 @@
       "guardrailsPipelineSettings": {
         "guardrails": []
       }
+    },
+    {
+      "versionId": "v7",
+      "versionTag": {
+        "versionNumber": 0,
+        "lastModifiedBy": {
+          "login": "api"
+        },
+        "lastModifiedOn": 1795778724665
+      },
+      "creationTag": {
+        "versionNumber": 0,
+        "lastModifiedBy": {
+          "login": "api"
+        },
+        "lastModifiedOn": 1795778724665
+      },
+      "pythonAgentSettings": {
+        "codeEnvSelection": {
+          "envMode": "EXPLICIT_ENV",
+          "envName": "INTERNAL_retrieval_augmented_generation_v1"
+        },
+        "dependencies": [],
+        "supportsImageInputs": false,
+        "canBeBlockedByCostLimiting": true,
+        "dkuProperties": [],
+        "containerExecSelection": {
+          "containerMode": "NONE"
+        },
+        "singleInstance": false,
+        "interactionLoggingSelection": {
+          "mode": "INHERIT",
+          "explicitSettings": {
+            "flushEveryBytes": 10000000,
+            "flushEveryS": 900,
+            "contentMode": "NO_LOGS_NO_TRACE"
+          }
+        },
+        "callerContextMode": "NONE"
+      },
+      "pluginAgentSettings": {
+        "canBeBlockedByCostLimiting": true,
+        "dkuProperties": [],
+        "containerExecSelection": {
+          "containerMode": "NONE"
+        },
+        "singleInstance": false,
+        "interactionLoggingSelection": {
+          "mode": "INHERIT",
+          "explicitSettings": {
+            "flushEveryBytes": 10000000,
+            "flushEveryS": 900,
+            "contentMode": "NO_LOGS_NO_TRACE"
+          }
+        },
+        "callerContextMode": "NONE"
+      },
+      "toolsUsingAgentSettings": {
+        "tools": [],
+        "completionSettings": {
+          "stopSequences": [],
+          "outputTrajectory": true
+        },
+        "shortTermMemoryEnabled": false,
+        "allowAgentsAsLLM": false,
+        "imageSupportMode": "AUTOMATIC",
+        "skillRefs": [],
+        "dkuProperties": [],
+        "containerExecSelection": {
+          "containerMode": "NONE"
+        },
+        "singleInstance": false,
+        "interactionLoggingSelection": {
+          "mode": "INHERIT",
+          "explicitSettings": {
+            "flushEveryBytes": 10000000,
+            "flushEveryS": 900,
+            "contentMode": "NO_LOGS_NO_TRACE"
+          }
+        },
+        "callerContextMode": "NONE"
+      },
+      "structuredAgentSettings": {
+        "dependencies": [],
+        "blocks": [],
+        "nextTurnBehaviour": "STARTING_BLOCK",
+        "codeEnvSelection": {
+          "envMode": "USE_BUILTIN_MODE"
+        },
+        "newLineAfterBlockOutput": true,
+        "includeScratchpadInSubBlocks": true,
+        "nextTurnSmartModeCompletionSettings": {
+          "stopSequences": [],
+          "outputTrajectory": true
+        },
+        "shortTermMemoryEnabled": false,
+        "allowAgentsAsLLM": false,
+        "imageSupportMode": "AUTOMATIC",
+        "skillRefs": [],
+        "dkuProperties": [],
+        "containerExecSelection": {
+          "containerMode": "NONE"
+        },
+        "singleInstance": false,
+        "interactionLoggingSelection": {
+          "mode": "INHERIT",
+          "explicitSettings": {
+            "flushEveryBytes": 10000000,
+            "flushEveryS": 900,
+            "contentMode": "NO_LOGS_NO_TRACE"
+          }
+        },
+        "callerContextMode": "NONE"
+      },
+      "externalAgentSettings": {
+        "dkuProperties": [],
+        "containerExecSelection": {
+          "containerMode": "NONE"
+        },
+        "singleInstance": false,
+        "interactionLoggingSelection": {
+          "mode": "INHERIT",
+          "explicitSettings": {
+            "flushEveryBytes": 10000000,
+            "flushEveryS": 900,
+            "contentMode": "NO_LOGS_NO_TRACE"
+          }
+        },
+        "callerContextMode": "NONE"
+      },
+      "ragllmSettings": {
+        "printSources": true,
+        "includeContentInSources": true,
+        "outputFormat": "SEPARATED",
+        "searchInputStrategySettings": {
+          "strategy": "RAW_QUERY",
+          "rewritePrompt": "When a message requires document retrieval, rewrite it to optimize retrieval from the vector store.\nFocus on clarity, disambiguation, and extracting the core intent.\nOutput only the rewritten query. Do not include comments or tips."
+        },
+        "retrievalSource": "EMBEDDING",
+        "ragSpecificGuardrails": {
+          "faithfulnessSettings": {
+            "answerOverwrite": "Could not come up with a factual enough answer.",
+            "enabled": false,
+            "threshold": 0.8,
+            "handling": "FAIL"
+          },
+          "relevancySettings": {
+            "answerOverwrite": "Could not come up with a relevant enough answer.",
+            "enabled": false,
+            "threshold": 0.8,
+            "handling": "FAIL"
+          },
+          "multimodalFaithfulnessSettings": {
+            "answerOverwrite": "Could not come up with a factual enough answer.",
+            "enabled": false,
+            "threshold": 0.8,
+            "handling": "FAIL"
+          },
+          "multimodalRelevancySettings": {
+            "answerOverwrite": "Could not come up with a relevant enough answer.",
+            "enabled": false,
+            "threshold": 0.8,
+            "handling": "FAIL"
+          }
+        },
+        "guardrailsPipelineSettings": {
+          "guardrails": []
+        },
+        "completionSettings": {
+          "stopSequences": [],
+          "outputTrajectory": true
+        },
+        "interactionLoggingSelection": {
+          "mode": "INHERIT",
+          "explicitSettings": {
+            "flushEveryBytes": 10000000,
+            "flushEveryS": 900,
+            "contentMode": "NO_LOGS_NO_TRACE"
+          }
+        },
+        "noSourcesStrategy": "CONTINUE",
+        "dkuProperties": [],
+        "contextMessage": "Answer strictly  based on the provided context.\nIf the answer to a factual question is not in the context, say you don\u0027t know and briefly state what information is missing.\nDo not use external knowledge, prior trained data, or provide information not explicitly found in the text.",
+        "enforceDocumentLevelSecurity": false,
+        "performFiltering": false,
+        "allowAgentInferredFiltering": false,
+        "filter": {
+          "distinct": false,
+          "enabled": false
+        },
+        "columnsDescriptions": [],
+        "retrievalColumns": [
+          "DKU_TEXT_EMBEDDING_COLUMN"
+        ],
+        "searchType": "SIMILARITY",
+        "similarityThreshold": 0.5,
+        "maxDocuments": 10,
+        "mmrK": 20,
+        "mmrDiversity": 0.25,
+        "useAdvancedReranking": false,
+        "rrfRankConstant": 60,
+        "rrfRankWindowSize": 4,
+        "includeScore": false,
+        "allowEmptyQuery": false,
+        "maxResultSizeMB": -1,
+        "reranking": {
+          "enabled": false,
+          "maxDocuments": 5
+        },
+        "sourcesSettings": {
+          "snippetFormat": "TEXT",
+          "metadataInSources": []
+        },
+        "augmentationFallbackStrategy": "USE_EMBEDDING"
+      },
+      "quickTestQueryStr": "{\n  \"messages\": [\n    {\n      \"role\": \"user\",\n      \"content\": \"Put your query here\"\n    }\n  ],\n  \"context\": {}\n}",
+      "guardrailsPipelineSettings": {
+        "guardrails": []
+      }
     }
   ],
   "conditionalOutputs": [],
