@@ -5,7 +5,8 @@
     ],
     "LLM": [
       "RECIPE:draft_buyer_notices",
-      "RECIPE:embed_gtc_documents"
+      "RECIPE:embed_gtc_documents",
+      "RECIPE:run_cargo_desk_on_cases"
     ],
     "AGENT": [
       "SAVED_MODEL:TEHNTjlH",
