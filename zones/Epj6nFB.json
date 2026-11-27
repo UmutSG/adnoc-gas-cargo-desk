@@ -17,7 +17,7 @@
   ],
   "shared": [],
   "position": {},
-  "shortDesc": "Cargo Desk coordinator with Schedule Analyst and Contract Advisor; tools read governed datasets, the delay API, the knowledge bank and the re-plan optimiser.",
+  "shortDesc": "Cargo Desk (code agent) coordinates Schedule Analyst and Contract Advisor; tools read governed datasets, the delay model, the contract knowledge bank and the re-plan optimiser.",
   "tags": [],
   "customFields": {},
   "checklists": {
