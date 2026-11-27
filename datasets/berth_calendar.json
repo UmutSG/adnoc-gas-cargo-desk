@@ -89,7 +89,7 @@
       {"name":"scenario","type":"string"},
       {"name":"berth_id","type":"string"},
       {"name":"product","type":"string"},
-      {"name":"date","type":"string"},
+      {"name":"date","type":"dateonly"},
       {"name":"berth_status","type":"string"},
       {"name":"reason","type":"string"}
     ],
