@@ -10,7 +10,10 @@
     "fields": []
   },
   "completionSettings": {
-    "stopSequences": []
+    "stopSequences": [],
+    "responseFormat": {
+      "type": "json"
+    }
   },
   "rawResponseOutputMode": "RAW_WITHOUT_TRACES",
   "llmId": "openai:OpenAI:gpt-5.2",
@@ -28,9 +31,92 @@
     "streamingDisabled": false,
     "chatMessages": {},
     "structuredPromptExamples": [],
-    "textPromptTemplateInputs": [],
+    "textPromptTemplate": "Draft a short schedule-change notice to the buyer for this cargo.\n\nCargo: {{cargo_id}} — {{product}}, {{quantity_t}} t, vessel {{vessel_name}}\nBuyer: {{buyer_name}} ({{country}}), {{contract_type}} contract, contractual notice period {{notice_hours}} hours, laycan flexibility {{laycan_flex_days}} day(s)\nOriginal plan: berth {{planned_berth}} on {{planned_date}} (laycan {{laycan_start}} to {{laycan_end}})\nNew plan: berth {{optimised_berth}} on {{optimised_date}}\nReason: {{change_reason}}\n\nWrite: a subject line, then 4–6 sentences: what changes, why, what stays the same, that the change is within the contract terms (laycan flexibility / notice period), and ask the buyer to confirm by reply. Plain, courteous, factual. Do not invent facts, numbers, clause numbers or names. Sign as: Export Scheduling Desk, ADNOC Gas.\nReturn JSON: {\"subject\": \"...\", \"body\": \"...\"}\n",
+    "textPromptTemplateInputs": [
+      {
+        "datasetColumnName": "cargo_id",
+        "name": "cargo_id",
+        "type": "TEXT"
+      },
+      {
+        "datasetColumnName": "product",
+        "name": "product",
+        "type": "TEXT"
+      },
+      {
+        "datasetColumnName": "quantity_t",
+        "name": "quantity_t",
+        "type": "TEXT"
+      },
+      {
+        "datasetColumnName": "vessel_name",
+        "name": "vessel_name",
+        "type": "TEXT"
+      },
+      {
+        "datasetColumnName": "buyer_name",
+        "name": "buyer_name",
+        "type": "TEXT"
+      },
+      {
+        "datasetColumnName": "country",
+        "name": "country",
+        "type": "TEXT"
+      },
+      {
+        "datasetColumnName": "contract_type",
+        "name": "contract_type",
+        "type": "TEXT"
+      },
+      {
+        "datasetColumnName": "notice_hours",
+        "name": "notice_hours",
+        "type": "TEXT"
+      },
+      {
+        "datasetColumnName": "laycan_flex_days",
+        "name": "laycan_flex_days",
+        "type": "TEXT"
+      },
+      {
+        "datasetColumnName": "planned_berth",
+        "name": "planned_berth",
+        "type": "TEXT"
+      },
+      {
+        "datasetColumnName": "planned_date",
+        "name": "planned_date",
+        "type": "TEXT"
+      },
+      {
+        "datasetColumnName": "laycan_start",
+        "name": "laycan_start",
+        "type": "TEXT"
+      },
+      {
+        "datasetColumnName": "laycan_end",
+        "name": "laycan_end",
+        "type": "TEXT"
+      },
+      {
+        "datasetColumnName": "optimised_berth",
+        "name": "optimised_berth",
+        "type": "TEXT"
+      },
+      {
+        "datasetColumnName": "optimised_date",
+        "name": "optimised_date",
+        "type": "TEXT"
+      },
+      {
+        "datasetColumnName": "change_reason",
+        "name": "change_reason",
+        "type": "TEXT"
+      }
+    ],
+    "textPromptSystemTemplate": "You draft operational shipping notices for ADNOC Gas export scheduling. Drafts are reviewed by a scheduler and never sent automatically. Use only the facts provided. This is a demonstration with synthetic data.\n",
     "debugEventsEnabled": false,
-    "promptMode": "PROMPT_TEMPLATE_STRUCTURED"
+    "promptMode": "PROMPT_TEMPLATE_TEXT"
   },
   "performFiltering": false
 }
