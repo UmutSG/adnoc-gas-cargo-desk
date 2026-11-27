@@ -76,6 +76,10 @@
           {
             "toolRef": "eiXneKU",
             "disabled": false
+          },
+          {
+            "toolRef": "mN8AfGh",
+            "disabled": false
           }
         ],
         "llmId": "openai:OpenAI:gpt-6-luna",
