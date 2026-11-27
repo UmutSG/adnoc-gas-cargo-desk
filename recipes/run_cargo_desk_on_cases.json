@@ -43,6 +43,8 @@
     }
   },
   "labels": [],
+  "description": "Prompt recipe: sends each test-case query to agent Cargo Desk (LLM Mesh) and stores the answer for evaluation.",
+  "shortDesc": "Runs the golden questions through the Cargo Desk agent.",
   "creationTag": {
     "versionNumber": 0,
     "lastModifiedBy": {
