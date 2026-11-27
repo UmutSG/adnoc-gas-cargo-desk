@@ -12,6 +12,9 @@
   "singleInstance": false,
   "requireHumanApproval": false,
   "allowEditingInputs": false,
+  "additionalDescriptionForLLM": "Synthetic buyer contract terms (dataset buyer_contracts, 12 fictional buyers; stand-in for each buyer\u0027s sales confirmation). Filter EQUALS on buyer_name (e.g. \u0027Lanna Petrochem Co.\u0027), buyer_id (\u0027B05\u0027) or product (\u0027LPG\u0027,\u0027LNG\u0027,\u0027Sulphur\u0027). Columns: country, product, contract_type (Term/Spot), laycan_flex_days, notice_hours (hours of notice the buyer must get for a schedule change), demurrage_usd_per_day.",
+  "description": "Synthetic buyer contract terms (dataset buyer_contracts, 12 fictional buyers; stand-in for each buyer\u0027s sales confirmation). Filter EQUALS on buyer_name (e.g. \u0027Lanna Petrochem Co.\u0027), buyer_id (\u0027B05\u0027) or product (\u0027LPG\u0027,\u0027LNG\u0027,\u0027Sulphur\u0027). Columns: country, product, contract_type (Term/Spot), laycan_flex_days, notice_hours (hours of notice the buyer must get for a schedule change), demurrage_usd_per_day.",
+  "shortDesc": "Buyer notice hours, laycan flexibility and demurrage rates (buyer_contracts).",
   "creationTag": {
     "versionNumber": 0,
     "lastModifiedBy": {
