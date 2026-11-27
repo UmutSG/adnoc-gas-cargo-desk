@@ -90,7 +90,20 @@
     }
   },
   "schema": {
-    "columns": [],
+    "columns": [
+      {"name":"mode","type":"string"},
+      {"name":"query","type":"string"},
+      {"name":"reference_answer","type":"string"},
+      {"name":"expectations","type":"string"},
+      {"name":"hitl_validation_policy","type":"string"},
+      {"name":"conversation_guidance","type":"string"},
+      {"name":"max_turns","type":"int"},
+      {"name":"llm_output","type":"string"},
+      {"name":"llm_validation_status","type":"string"},
+      {"name":"llm_raw_response","type":"string"},
+      {"name":"llm_error_message","type":"string"},
+      {"name":"llm_raw_query","type":"string"}
+    ],
     "userModified": true
   },
   "typeSystemVersion": "V2",
