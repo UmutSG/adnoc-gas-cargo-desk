@@ -118,7 +118,6 @@
       {"name":"berth_id","type":"string"},
       {"name":"max_vessel_t","type":"bigint"},
       {"name":"loading_hours","type":"bigint"},
-      {"name":"date","type":"dateonly"},
       {"name":"berth_status","type":"string"},
       {"name":"reason","type":"string"},
       {"name":"product_berths_open","type":"bigint"}
