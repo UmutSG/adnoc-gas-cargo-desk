@@ -4,6 +4,7 @@
   "items": [],
   "shared": [],
   "position": {},
+  "shortDesc": "Agent review test cases run through the Cargo Desk; agent evaluation scores answers into an evaluation store.",
   "tags": [],
   "customFields": {},
   "checklists": {
