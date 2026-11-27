@@ -66,6 +66,19 @@
         "timezone_id": "UTC",
         "lang": "en_US"
       }
+    },
+    {
+      "metaType": "PROCESSOR",
+      "type": "ColumnsSelector",
+      "params": {
+        "columns": [
+          "berth_id",
+          "report_time",
+          "incoterm"
+        ],
+        "keep": false,
+        "appliesTo": "COLUMNS"
+      }
     }
   ],
   "maxProcessedMemTableBytes": -1,
