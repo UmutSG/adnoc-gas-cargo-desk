@@ -2,8 +2,8 @@
   "name": "delay_drivers_lookup",
   "type": "DatasetRowLookup",
   "params": {
-    "retrievalMode": "SINGLE_RECORD",
-    "maxRecords": 5,
+    "retrievalMode": "MULTIPLE_RECORDS",
+    "maxRecords": 40,
     "datasetInteractionUserMode": "AS_TOOL_RUNNER",
     "datasetSmartName": "cargo_risk",
     "datasetRef": "cargo_risk"
