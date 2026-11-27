@@ -2,7 +2,7 @@
   "type": "Filesystem",
   "managed": true,
   "featureGroup": false,
-  "description": "Cargoes the optimiser moves (after scenario) with the reason, buyer and notice terms.",
+  "description": "Cargoes the optimiser moves (after scenario) with the reason, buyer and notice terms.\n\nCOBUILD INSTRUCTION (optional, copy and paste into Cobuild):\nIn flow zone \u002708 · Cobuild – Buyer Impact\u0027, using the datasets plan_changes and buyer_contracts, build a \u0027buyers to call first\u0027 list:\n1. Join plan_changes with buyer_contracts on buyer_id (keep buyer_name, country, contract_type, notice_hours, laycan_flex_days).\n2. Group by buyer_name: number of changed cargoes, total quantity_t, and total donothing_demurrage_usd (demurrage the new plan avoids).\n3. Sort by number of changed cargoes, then by total demurrage avoided, descending, into a dataset named buyers_to_call_first.\nPut every recipe in zone 08 and give each recipe and dataset a short description.",
   "shortDesc": "Cargoes the optimiser moves (after scenario) with the reason, buyer and notice terms.",
   "formatType": "csv",
   "checklists": {
