@@ -43,6 +43,7 @@
     }
   },
   "labels": [],
+  "shortDesc": "Score horizon cargoes with the delay model (probabilities + explanations).",
   "creationTag": {
     "versionNumber": 0,
     "lastModifiedBy": {
