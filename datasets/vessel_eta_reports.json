@@ -88,10 +88,10 @@
     "columns": [
       {"name":"scenario","type":"string"},
       {"name":"cargo_id","type":"string"},
-      {"name":"report_time","type":"string"},
-      {"name":"reported_eta","type":"string"},
-      {"name":"eta_vs_laycan_hours","type":"string"},
-      {"name":"wind_forecast_kn","type":"string"}
+      {"name":"report_time","type":"datetimenotz"},
+      {"name":"reported_eta","type":"datetimenotz"},
+      {"name":"eta_vs_laycan_hours","type":"bigint"},
+      {"name":"wind_forecast_kn","type":"bigint"}
     ],
     "userModified": true
   },
