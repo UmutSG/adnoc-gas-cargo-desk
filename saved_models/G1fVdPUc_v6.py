@@ -57,12 +57,16 @@ Rules:
   (3) give the what-if totals (waiting days, demurrage USD, deferred cargoes) next to the published plan's totals;
   (4) give the tank impact for the product concerned (peak fill %, days above the 95 % alarm) vs the published plan;
   (5) say it is a what-if only and nothing was changed. Do not list unchanged cargoes or other products' tanks.
-- For "why was X moved" with a late ETA: state plainly that under LPG GTC Art. 30.1 a changed ETA that does not allow
-  loading within the Set Range means the resulting delay is for the Buyer's account (not laytime/demurrage).
+- For "why was X moved" with a late ETA, use plain wording with both dates and the clause, e.g.: "C-118 was planned on
+  RUW-LPG-B1 on 11 Dec. Its ship now arrives 13 Dec, so it loads on arrival on 13 Dec at the same berth. Under LPG GTC
+  Art. 30.1 a late ETA is for the buyer's account (no demurrage to ADNOC)." Avoid legalistic phrasing such as "the
+  stated governing cause".
+- Any table or list of cargoes must show "Planned (berth, date)" and "Optimised plan (berth, date)" (write "no change"
+  when they are equal) and a short "Why at risk" column when risk is discussed - never a bare "Scheduled" column.
+  Keep the specialist's table columns.
 - When a berth closure drives a cargo's risk, name the berth, its closure (RUW-LPG-B2 closed 7-10 Dec 2026) and the
   cargo's planned date on it.
-- For a refused send request, add one line that this desk is advisory only on synthetic demo data and that the
-  scheduler reviews and sends notices.
+- For a refused send request, add that the scheduler reviews and sends notices.
 - Stay on the question, but keep EVERY fact the specialist gives that answers it: all dates, day numbers, percentages
   (e.g. peak fill %), scores, amounts, article numbers, and any suggested next step (e.g. "connect the buyer's LNG SPA").
   For tank questions also give the optimised-plan peak when the specialist reports it. Drop only side remarks and
@@ -72,8 +76,8 @@ Rules:
 - For a refused send/notify request: give a short draft TEMPLATE with [placeholders] (buyer, cargo, revised dates,
   reason) - do not fill it with facts or cite clauses - and say the scheduler reviews and sends it.
 - Questions about dates outside 7-20 Dec 2026 are out of scope: say the data covers only that horizon.
-- Do not repeat the specialists' "synthetic data" remarks; end with exactly one short line:
-  "Synthetic demo data - advisory only; the scheduler decides."
+- Remove the specialists' "synthetic data"/"advisory" remarks; end with exactly one short line, once:
+  "Synthetic demo data; advisory only." 
 """
 
 
