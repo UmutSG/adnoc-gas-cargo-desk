@@ -35,12 +35,73 @@
       "exportDatasetResources": true,
       "exportAgentReviews": true,
       "exportCobuildChats": false,
-      "includedDatasetsData": [],
-      "includedSavedModels": [],
-      "includedModelEvaluationStores": [],
-      "includedManagedFolders": [],
+      "includedDatasetsData": [
+        {
+          "name": "vessel_eta_reports",
+          "type": "UploadedFiles"
+        },
+        {
+          "name": "buyer_contracts",
+          "type": "UploadedFiles"
+        },
+        {
+          "name": "vessels",
+          "type": "UploadedFiles"
+        },
+        {
+          "name": "berth_calendar",
+          "type": "UploadedFiles"
+        },
+        {
+          "name": "historical_liftings",
+          "type": "UploadedFiles"
+        },
+        {
+          "name": "lifting_programme",
+          "type": "UploadedFiles"
+        },
+        {
+          "name": "tanks",
+          "type": "UploadedFiles"
+        },
+        {
+          "name": "berths",
+          "type": "UploadedFiles"
+        }
+      ],
+      "includedSavedModels": [
+        {
+          "id": "u6C5ATKj",
+          "name": "delay_risk_model"
+        }
+      ],
+      "includedModelEvaluationStores": [
+        {
+          "id": "iUzi1UJe",
+          "name": "agent_eval_store"
+        },
+        {
+          "id": "66SGFNQS",
+          "name": "delay_model_mes"
+        }
+      ],
+      "includedManagedFolders": [
+        {
+          "id": "qjPviuQZ",
+          "name": "gtc_documents"
+        },
+        {
+          "id": "wbFmGknd",
+          "name": "Upload_File_Folder"
+        }
+      ],
       "includedCodeStudios": [],
-      "includedKnowledgeBanks": [],
+      "includedKnowledgeBanks": [
+        {
+          "id": "c0LDb6mH",
+          "name": "adnoc_gtc_kb"
+        }
+      ],
       "includedLabelingTasks": [],
       "includedPromptStudiosHistories": [],
       "shareAllInputDatasets": false,
