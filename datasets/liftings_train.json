@@ -195,7 +195,7 @@
           "model_ref": "u6C5ATKj",
           "columns_dataset": [],
           "columns_model": [],
-          "ds_ref": "liftings_recent"
+          "ds_ref": "liftings_features"
         },
         "meta": {
           "name": "Check dataset against a reference",
