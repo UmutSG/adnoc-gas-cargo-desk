@@ -1,7 +1,7 @@
 {
   "type": "step_based",
   "name": "RETRAIN_DELAY_MODEL",
-  "active": false,
+  "active": true,
   "checklists": {
     "checklists": []
   },
