@@ -185,7 +185,27 @@
   },
   "metricsChecks": {
     "monitor": false,
-    "checks": [],
+    "checks": [
+      {
+        "config": {
+          "input_mode": "model",
+          "message_type": "error_message",
+          "tolerance": 0.01,
+          "range_mode": "absolute_range",
+          "model_ref": "u6C5ATKj"
+        },
+        "meta": {
+          "name": "Check dataset against a reference",
+          "label": ""
+        },
+        "id": "ngtNguJu",
+        "type": "custom_python_model-data-compliance_check-against-reference",
+        "displayName": "Model Data Compliance - Check dataset against a reference",
+        "computeOnBuildMode": "PARTITION",
+        "autoRun": true,
+        "enabled": true
+      }
+    ],
     "displayedState": {
       "checks": []
     }
