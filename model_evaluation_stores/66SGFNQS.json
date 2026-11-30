@@ -54,7 +54,29 @@
   },
   "metricsChecks": {
     "runOnBuild": false,
-    "checks": [],
+    "checks": [
+      {
+        "type": "numericRange",
+        "minimum": 0.6,
+        "maximum": 0.0,
+        "softMinimum": 0.75,
+        "softMaximum": 0.0,
+        "minimumEnabled": true,
+        "maximumEnabled": false,
+        "softMinimumEnabled": true,
+        "softMaximumEnabled": false,
+        "metricId": "model_perf:ACCURACY",
+        "autoComputeMetric": false,
+        "meta": {
+          "name": "Value in range",
+          "label": "Accuracy Check"
+        },
+        "displayName": "",
+        "computeOnBuildMode": "PARTITION",
+        "autoRun": true,
+        "enabled": true
+      }
+    ],
     "displayedState": {
       "partition": "NP",
       "checks": []
