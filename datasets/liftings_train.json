@@ -188,13 +188,14 @@
     "checks": [
       {
         "config": {
-          "input_mode": "model",
+          "input_mode": "dataset",
           "message_type": "error_message",
           "tolerance": 0.05,
           "range_mode": "absolute_range",
-          "model_ref": "TEHNTjlH",
+          "model_ref": "u6C5ATKj",
           "columns_dataset": [],
-          "columns_model": []
+          "columns_model": [],
+          "ds_ref": "liftings_train"
         },
         "meta": {
           "name": "Check dataset against a reference",
