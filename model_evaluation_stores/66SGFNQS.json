@@ -48,7 +48,10 @@
       "partition": "NP",
       "columns": [],
       "metrics": [
-        "reporting:BUILD_DURATION"
+        "reporting:BUILD_DURATION",
+        "model_perf:AUC",
+        "check:CHECK:Accuracy Check",
+        "model_perf:ACCURACY"
       ]
     }
   },
