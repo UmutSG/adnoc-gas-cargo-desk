@@ -7,7 +7,7 @@
   "cleanTemporaryVersionsPostJob": false,
   "name": "delay_risk_model",
   "contentType": "prediction/py_memory",
-  "activeVersion": "initial",
+  "activeVersion": "1796056687747",
   "inlineVersions": [],
   "conditionalOutputs": [],
   "partitioning": {
