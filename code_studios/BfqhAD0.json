@@ -1,0 +1,19 @@
+{
+  "name": "Code_Studio_ADNOC",
+  "libName": "Code_Studio_ADNOC",
+  "templateId": "Sid_Code_Studio",
+  "params": {},
+  "owner": "umut.satir@dataiku.com",
+  "creationTag": {
+    "versionNumber": 0,
+    "lastModifiedBy": {
+      "login": "umut.satir@dataiku.com"
+    },
+    "lastModifiedOn": 1796066220674
+  },
+  "tags": [],
+  "customFields": {},
+  "checklists": {
+    "checklists": []
+  }
+}
