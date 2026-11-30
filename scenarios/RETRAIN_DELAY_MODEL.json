@@ -11,7 +11,28 @@
     "suppressTriggersWhileRunning": true
   },
   "tags": [],
-  "triggers": [],
+  "triggers": [
+    {
+      "id": "gmQt0fsh",
+      "type": "temporal",
+      "name": "Time-based",
+      "delay": 5,
+      "active": true,
+      "params": {
+        "repeatFrequency": 1,
+        "frequency": "Monthly",
+        "startingFrom": "2026-11-30",
+        "daysOfWeek": [
+          "Monday"
+        ],
+        "monthlyRunOn": "LAST_DAY_OF_THE_MONTH",
+        "minute": 0,
+        "hour": 0,
+        "timezone": "SERVER",
+        "lastUpdate": 1796056670653
+      }
+    }
+  ],
   "reporters": [],
   "params": {
     "steps": [
